@@ -1,0 +1,81 @@
+name: Update Godox firmware
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # 每天 03:17 UTC（北京时间 11:17）
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 强制重新下载全部固件
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: godox-firmware-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Download all firmware
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.force }}" = "true" ]; then EXTRA="--force"; fi
+          python download_firmwares.py --workers 6 $EXTRA
+
+      - name: Read manifest metadata
+        id: meta
+        run: |
+          TAG=$(python -c "import json;m=json.load(open('firmwares/manifest.json',encoding='utf-8'));print('firmware-'+m['content_sha256'][:12])")
+          COUNT=$(python -c "import json;print(json.load(open('firmwares/manifest.json',encoding='utf-8'))['count'])")
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
+
+      - name: Commit snapshot
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add firmwares
+          if git diff --cached --quiet; then
+            echo "No firmware changes."
+          else
+            git commit -m "chore: update Godox firmware snapshot"
+            git push
+          fi
+
+      - name: Publish release
+        if: steps.commit.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.meta.outputs.tag }}
+          COUNT: ${{ steps.meta.outputs.count }}
+        run: |
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG already exists."
+            exit 0
+          fi
+          {
+            echo "Godox G3 固件快照"
+            echo
+            echo "- 固件数量：$COUNT"
+            echo "- 来源：https://www.godox.com/Downloads/G3_firmwares.json"
+            echo "- 更新时间：$(date -u '+%Y-%m-%d %H:%M UTC')"
+            echo "- 内容指纹：$TAG"
+          } > release_notes.md
+          gh release create "$TAG" \
+            --title "Godox firmware $TAG" \
+            --notes-file release_notes.md \
+            firmwares/manifest.json \
+            firmwares/source_manifest.json \
+            firmwares/archives/*.zip

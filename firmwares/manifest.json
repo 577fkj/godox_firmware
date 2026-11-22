@@ -1,0 +1,918 @@
+{
+  "base_url": "/Downloads/G3_V2.0_bins",
+  "content_sha256": "cfcc8d29d7b230872b42ed62f152a7e4aa0efd81945bc0602a6ab7377eaa4214",
+  "count": 70,
+  "firmwares": [
+    {
+      "archive": "archives/AD100Pro_V1.2.zip",
+      "bins": [
+        "bins/AD100Pro_V1.2/AD100Pro_V1.2.bin"
+      ],
+      "device_id": "AD100Pro",
+      "firmware_url": "AD100Pro_V1.2.zip",
+      "release_date": "2022/08/16",
+      "sha256": "6459f6c2e889852d619078d98d7cea322e8242d3fe6207a21bd3588770a8fda8",
+      "size": 30499,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD100Pro_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
+      "archive": "archives/AD1200Pro_V1.2.zip",
+      "bins": [
+        "bins/AD1200Pro_V1.2/AD1200Pro_V1.2.bin"
+      ],
+      "device_id": "AD1200Pro",
+      "firmware_url": "AD1200Pro_V1.2.zip",
+      "release_date": "2022/08/16",
+      "sha256": "c3079511e183aa787c2752c5064cc32fd1dbfaa2b413a977d85da404d829f60c",
+      "size": 38957,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD1200Pro_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
+      "archive": "archives/AD200ProII_V1.03.zip",
+      "bins": [
+        "bins/AD200ProII_V1.03/AD200ProII_V1.03.bin"
+      ],
+      "device_id": "AD200ProII",
+      "firmware_url": "AD200ProII_V1.03.zip",
+      "release_date": "2024/09/27",
+      "sha256": "be68256779ac34ca3a2610b0452ff0d030376cc1bbb993456c42445ea7b7b76a",
+      "size": 188201,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD200ProII_V1.03.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "archives/AD200Pro_A_V1.6(for Version A).zip",
+      "bins": [
+        "bins/AD200Pro_A_V1.6(for Version A)/AD200Pro_A_V1.6(for Version A).bin"
+      ],
+      "device_id": "AD200Pro_A",
+      "firmware_url": "AD200Pro_A_V1.6(for Version A).zip",
+      "release_date": "2024/05/22",
+      "sha256": "08e1b657038f1913c11951182bdf11a3c143d32811ee70ffb0f97e05bf83ab60",
+      "size": 28209,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD200Pro_A_V1.6%28for%20Version%20A%29.zip",
+      "version": "V1.6"
+    },
+    {
+      "archive": "archives/AD200Pro_V1.6.zip",
+      "bins": [
+        "bins/AD200Pro_V1.6/AD200Pro_V1.6.bin"
+      ],
+      "device_id": "AD200Pro",
+      "firmware_url": "AD200Pro_V1.6.zip",
+      "release_date": "2024/05/22",
+      "sha256": "aaa717fd61e1e518542a3c46aa53931ee3feb36ce178c3dfc08acf0cf9281437",
+      "size": 28746,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD200Pro_V1.6.zip",
+      "version": "V1.6"
+    },
+    {
+      "archive": "archives/AD300Pro_V1.2.zip",
+      "bins": [
+        "bins/AD300Pro_V1.2/AD300Pro_V1.2.bin"
+      ],
+      "device_id": "AD300Pro",
+      "firmware_url": "AD300Pro_V1.2.zip",
+      "release_date": "2022/08/16",
+      "sha256": "49c77472c0beb9eaba9bcf37d4b59da92b869547e1131f606a2cadb5676e207d",
+      "size": 26458,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD300Pro_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
+      "archive": "archives/AD400Pro_V1.4.zip",
+      "bins": [
+        "bins/AD400Pro_V1.4/AD400Pro_V1.4.bin"
+      ],
+      "device_id": "AD400Pro",
+      "firmware_url": "AD400Pro_V1.4.zip",
+      "release_date": "2023/08/11",
+      "sha256": "8aeadc02430572bc522acb787da0b6ac1a119dccafd0cf9fcf01cdc7f78d7b19",
+      "size": 36473,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD400Pro_V1.4.zip",
+      "version": "V1.4"
+    },
+    {
+      "archive": "archives/AD600ProII_V1.07.zip",
+      "bins": [
+        "bins/AD600ProII_V1.07/AD600ProII_V1.07.bin"
+      ],
+      "device_id": "AD600ProII",
+      "firmware_url": "AD600ProII_V1.07.zip",
+      "release_date": "2024/10/21",
+      "sha256": "ed6b16d1909d41269fb601754c0927234b5ae66378576b5e02691a6fffbd7eab",
+      "size": 188614,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD600ProII_V1.07.zip",
+      "version": "V1.07"
+    },
+    {
+      "archive": "archives/Lux_Master_V1.02.zip",
+      "bins": [
+        "bins/Lux_Master_V1.02/Lux_Master_V1.02.bin"
+      ],
+      "device_id": "Lux_Master",
+      "firmware_url": "Lux_Master_V1.02.zip",
+      "release_date": "2024/05/09",
+      "sha256": "4c3dc0f8fa8e17b8f93b9f4d43cafdf7a8165c5459f9d6d826b2cdca18bef0a2",
+      "size": 241936,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/Lux_Master_V1.02.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "archives/P2400_GODOX_V2.7.zip",
+      "bins": [
+        "bins/P2400_GODOX_V2.7/P2400_GODOX_V2.7.bin"
+      ],
+      "device_id": "P2400",
+      "firmware_url": "P2400_GODOX_V2.7.zip",
+      "release_date": "2026/7/6",
+      "sha256": "ed733df192b56f4eeffc97c0e383f4bd591664f82d7c2d8632493ca5c6676713",
+      "size": 57018,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/P2400_GODOX_V2.7.zip",
+      "version": "V2.7"
+    },
+    {
+      "archive": "archives/V100C_V1.11.zip",
+      "bins": [
+        "bins/V100C_V1.11/V100C_V1.11.bin"
+      ],
+      "device_id": "V100C",
+      "firmware_url": "V100C_V1.11.zip",
+      "release_date": "2025/11/26",
+      "sha256": "9e0f4ac1bc485767a4fed06aeb01238accb9a0375939b1aa097dc241362e23a4",
+      "size": 315450,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100C_V1.11.zip",
+      "version": "V1.11"
+    },
+    {
+      "archive": "archives/V100F_V1.03.zip",
+      "bins": [
+        "bins/V100F_V1.03/V100F_V1.03.bin"
+      ],
+      "device_id": "V100F",
+      "firmware_url": "V100F_V1.03.zip",
+      "release_date": "2025/11/26",
+      "sha256": "f470ff92af0fb486b8774816eaae403581383f7bc0e47f86e0ad3404b07bb62c",
+      "size": 312940,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100F_V1.03.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "archives/V100N_V1.05.zip",
+      "bins": [
+        "bins/V100N_V1.05/V100N_V1.05.bin"
+      ],
+      "device_id": "V100N",
+      "firmware_url": "V100N_V1.05.zip",
+      "release_date": "2026/4/10",
+      "sha256": "5411b255ff09827dae213e64002d21b0dc6e15f155cd69a4e3b1bfed739379bc",
+      "size": 310302,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100N_V1.05.zip",
+      "version": "V1.05"
+    },
+    {
+      "archive": "archives/V100O_V1.04.zip",
+      "bins": [
+        "bins/V100O_V1.04/V100O_V1.04.bin"
+      ],
+      "device_id": "V100O",
+      "firmware_url": "V100O_V1.04.zip",
+      "release_date": "2025/11/26",
+      "sha256": "317a46f74c1352ce2e3b17a712ac01f38cd9c16004bacfd7cbc65cd5f076f589",
+      "size": 309853,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100O_V1.04.zip",
+      "version": "V1.04"
+    },
+    {
+      "archive": "archives/V100S_V1.06.zip",
+      "bins": [
+        "bins/V100S_V1.06/V100S_V1.06.bin"
+      ],
+      "device_id": "V100S",
+      "firmware_url": "V100S_V1.06.zip",
+      "release_date": "2025/11/26",
+      "sha256": "f5f3b05a9428725ba81afe3e96c5f284842f6fd8720e841b57996604587d2bb9",
+      "size": 319151,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100S_V1.06.zip",
+      "version": "V1.06"
+    },
+    {
+      "archive": "archives/V1C_V1.9.zip",
+      "bins": [
+        "bins/V1C_V1.9/V1C_V1.9.bin"
+      ],
+      "device_id": "V1C",
+      "firmware_url": "V1C_V1.9.zip",
+      "release_date": "2022/08/16",
+      "sha256": "f85af16b2ad4af17e4d4ecdc912f882c1c608cbb31ec4acdf4d7ed42899b542d",
+      "size": 55048,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1C_V1.9.zip",
+      "version": "V1.9"
+    },
+    {
+      "archive": "archives/V1F_V1.3.zip",
+      "bins": [
+        "bins/V1F_V1.3/V1F_V1.3.bin"
+      ],
+      "device_id": "V1F",
+      "firmware_url": "V1F_V1.3.zip",
+      "release_date": "2022/08/16",
+      "sha256": "176bd89fc9a788293f1bc052b7015f14a6a200b5c305235cc06d9cdaf71c2fa7",
+      "size": 50051,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1F_V1.3.zip",
+      "version": "V1.3"
+    },
+    {
+      "archive": "archives/V1N_V1.6.zip",
+      "bins": [
+        "bins/V1N_V1.6/V1N_V1.6.bin"
+      ],
+      "device_id": "V1N",
+      "firmware_url": "V1N_V1.6.zip",
+      "release_date": "2022/08/16",
+      "sha256": "27f1587ee64a33000accef150293e20d3a880765e362dfd32ece7960690e4769",
+      "size": 49049,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1N_V1.6.zip",
+      "version": "V1.6"
+    },
+    {
+      "archive": "archives/V1O_V1.3.zip",
+      "bins": [
+        "bins/V1O_V1.3/V1O_V1.3.bin"
+      ],
+      "device_id": "V1O",
+      "firmware_url": "V1O_V1.3.zip",
+      "release_date": "2022/08/16",
+      "sha256": "cf4004f002f7c857898f6c8c45c2312bd6e990c19164c3e213fb6d49070f7c47",
+      "size": 47423,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1O_V1.3.zip",
+      "version": "V1.3"
+    },
+    {
+      "archive": "archives/V1P_V1.2.zip",
+      "bins": [
+        "bins/V1P_V1.2/V1P_V1.2.bin"
+      ],
+      "device_id": "V1P",
+      "firmware_url": "V1P_V1.2.zip",
+      "release_date": "2020/07/16",
+      "sha256": "5aba8e984de1157c70277a19869e46900f6f2e301b1270f28f002696eda43a81",
+      "size": 48410,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1P_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
+      "archive": "archives/V1S_V1.8.zip",
+      "bins": [
+        "bins/V1S_V1.8/V1S_V1.8.bin"
+      ],
+      "device_id": "V1S",
+      "firmware_url": "V1S_V1.8.zip",
+      "release_date": "2022/08/16",
+      "sha256": "2f751cc7a7354bb9f53b54356ee5a126d069bfcd17823ce36e929b385b2acc75",
+      "size": 49452,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1S_V1.8.zip",
+      "version": "V1.8"
+    },
+    {
+      "archive": "archives/V1midN_V1.01.zip",
+      "bins": [
+        "bins/V1midN_V1.01/V1midN_V1.01.bin"
+      ],
+      "device_id": "V1midN",
+      "firmware_url": "V1midN_V1.01.zip",
+      "release_date": "2026/4/10",
+      "sha256": "2f4725aea9ce9bb80ed1afca8f8b0cc121a0ae43a2b7a3aa8cba4035d0beb57d",
+      "size": 281342,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1midN_V1.01.zip",
+      "version": "V1.01"
+    },
+    {
+      "archive": "archives/V480C_V1.03.zip",
+      "bins": [
+        "bins/V480C_V1.03/V480C_V1.03.bin"
+      ],
+      "device_id": "V480C",
+      "firmware_url": "V480C_V1.03.zip",
+      "release_date": "2026/02/11",
+      "sha256": "b2a1d394ac7d1407d5279b89a5945cf61c2acc59bd9447984297c97d4b276bb2",
+      "size": 288205,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480C_V1.03.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "archives/V480F_V1.03.zip",
+      "bins": [
+        "bins/V480F_V1.03/V480F_V1.03.bin"
+      ],
+      "device_id": "V480F",
+      "firmware_url": "V480F_V1.03.zip",
+      "release_date": "2026/02/11",
+      "sha256": "34f75d55f34c6d7dd864b8df64a2ac36dae2920a6761780a5a1c0e45c1774cae",
+      "size": 284696,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480F_V1.03.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "archives/V480N_V1.04.zip",
+      "bins": [
+        "bins/V480N_V1.04/V480N_V1.04.bin"
+      ],
+      "device_id": "V480N",
+      "firmware_url": "V480N_V1.04.zip",
+      "release_date": "2026/4/10",
+      "sha256": "a4dfcdb34bec1573cce4273bdbcc918713b27a640a92aa2aaa7a8d4e8768c26a",
+      "size": 282056,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480N_V1.04.zip",
+      "version": "V1.04"
+    },
+    {
+      "archive": "archives/V480O_V1.03.zip",
+      "bins": [
+        "bins/V480O_V1.03/V480O_V1.03.bin"
+      ],
+      "device_id": "V480O",
+      "firmware_url": "V480O_V1.03.zip",
+      "release_date": "2026/02/11",
+      "sha256": "9e6309462ce4366de9c35330d893fedd059a5c46b1bb1a136a0303c8d517cefa",
+      "size": 281830,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480O_V1.03.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "archives/V480S_V1.03.zip",
+      "bins": [
+        "bins/V480S_V1.03/V480S_V1.03.bin"
+      ],
+      "device_id": "V480S",
+      "firmware_url": "V480S_V1.03.zip",
+      "release_date": "2026/02/11",
+      "sha256": "b013e33fb495930a64ef1fec23191c84d20fd1d5fa441d8a0e7d7c26716354ed",
+      "size": 291340,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480S_V1.03.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "archives/V860IIIC_V1.3.zip",
+      "bins": [
+        "bins/V860IIIC_V1.3/V860IIIC_V1.3.bin"
+      ],
+      "device_id": "V860IIIC",
+      "firmware_url": "V860IIIC_V1.3.zip",
+      "release_date": "2022/08/16",
+      "sha256": "5333684d4a6f7d1ba8af0bc78ea807a138c14b4e6b52fbf3516af7f2df6d2387",
+      "size": 55514,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V860IIIC_V1.3.zip",
+      "version": "V1.3"
+    },
+    {
+      "archive": "archives/V860IIIF_V1.1.zip",
+      "bins": [
+        "bins/V860IIIF_V1.1/V860IIIF_V1.1.bin"
+      ],
+      "device_id": "V860IIIF",
+      "firmware_url": "V860IIIF_V1.1.zip",
+      "release_date": "2022/08/16",
+      "sha256": "688671c8ed1c9c00def47297272d445055d131149cc66d213f04bcfb731ab05a",
+      "size": 50666,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V860IIIF_V1.1.zip",
+      "version": "V1.1"
+    },
+    {
+      "archive": "archives/V860IIIN_V1.1.zip",
+      "bins": [
+        "bins/V860IIIN_V1.1/V860IIIN_V1.1.bin"
+      ],
+      "device_id": "V860IIIN",
+      "firmware_url": "V860IIIN_V1.1.zip",
+      "release_date": "2022/08/17",
+      "sha256": "dafc4d4c46bce64c9b9435833c57bb77ee546c34a22c9a6ac44b7960562decd8",
+      "size": 49577,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V860IIIN_V1.1.zip",
+      "version": "V1.1"
+    },
+    {
+      "archive": "archives/V860IIIO_V1.1.zip",
+      "bins": [
+        "bins/V860IIIO_V1.1/V860IIIO_V1.1.bin"
+      ],
+      "device_id": "V860IIIO",
+      "firmware_url": "V860IIIO_V1.1.zip",
+      "release_date": "2022/08/16",
+      "sha256": "fd53244a21dfd427bd8f34600250b5bd34df07d17a64d31263680fc8d21b39bd",
+      "size": 48898,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V860IIIO_V1.1.zip",
+      "version": "V1.1"
+    },
+    {
+      "archive": "archives/V860IIIS_V1.1.zip",
+      "bins": [
+        "bins/V860IIIS_V1.1/V860IIIS_V1.1.bin"
+      ],
+      "device_id": "V860IIIS",
+      "firmware_url": "V860IIIS_V1.1.zip",
+      "release_date": "2022/08/16",
+      "sha256": "36efc4f0aba65d1c8c328db209d4a180495e00a6df952ad919497ae3437ae74e",
+      "size": 49876,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V860IIIS_V1.1.zip",
+      "version": "V1.1"
+    },
+    {
+      "archive": "archives/WMicS1_RX_V2.00_21.zip",
+      "bins": [
+        "bins/WMicS1_RX_V2.00_21/WMicS1_RX_V2.00_21.bin"
+      ],
+      "device_id": "WMicS1_RX",
+      "firmware_url": "WMicS1_RX_V2.00_21.zip",
+      "release_date": "2023/08/28",
+      "sha256": "d8f97a302d9605a48df4dc4cedf750b25c3e15b2c9e09edb2ec669b3380aefd1",
+      "size": 27481,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/WMicS1_RX_V2.00_21.zip",
+      "version": "V2.00_21"
+    },
+    {
+      "archive": "archives/WMicS1_TX_V2.00_20.zip",
+      "bins": [
+        "bins/WMicS1_TX_V2.00_20/WMicS1_TX_V2.00_20.bin"
+      ],
+      "device_id": "WMicS1_TX",
+      "firmware_url": "WMicS1_TX_V2.00_20.zip",
+      "release_date": "2021/08/04",
+      "sha256": "0762c083619ef470ad68a2e7bb7a9806885cce04b78c2ccde61e0cdc8927f0be",
+      "size": 22064,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/WMicS1_TX_V2.00_20.zip",
+      "version": "V2.00_20"
+    },
+    {
+      "archive": "archives/X1RC_V26.zip",
+      "bins": [
+        "bins/X1RC_V26/X1RC_V26.bin"
+      ],
+      "device_id": "X1RC",
+      "firmware_url": "X1RC_V26.zip",
+      "release_date": "2022/06/15",
+      "sha256": "cecf80ccc41d8ae6a123a713c7657d50a82787c5e58d7d8b6e9bc6ab4b7c2856",
+      "size": 15929,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X1RC_V26.zip",
+      "version": "V26"
+    },
+    {
+      "archive": "archives/X1RN_V22.zip",
+      "bins": [
+        "bins/X1RN_V22/X1RN_V22.bin"
+      ],
+      "device_id": "X1RN",
+      "firmware_url": "X1RN_V22.zip",
+      "release_date": "2024/06/05",
+      "sha256": "3940e980487166436bfa1953b2d2e213e81285db14586c50f76f0e6a7515546d",
+      "size": 16761,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X1RN_V22.zip",
+      "version": "V22"
+    },
+    {
+      "archive": "archives/X1RS_V05.zip",
+      "bins": [
+        "bins/X1RS_V05/X1RS_V05.bin"
+      ],
+      "device_id": "X1RS",
+      "firmware_url": "X1RS_V05.zip",
+      "release_date": "2024/06/05",
+      "sha256": "abc7d26bc8b79e7e7d34a62b19b01fac2ac307beccce12ff7dea34f5d3215137",
+      "size": 15843,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X1RS_V05.zip",
+      "version": "V05"
+    },
+    {
+      "archive": "archives/X2TC_V1.40.zip",
+      "bins": [
+        "bins/X2TC_V1.40/X2TC_V1.40.bin"
+      ],
+      "device_id": "X2TC",
+      "firmware_url": "X2TC_V1.40.zip",
+      "release_date": "2022/06/30",
+      "sha256": "fbcd00957862bf860c250721f5712a581a22cf3345875f8acc89a2e743ff793e",
+      "size": 47976,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TC_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/X2TC_Z01_V1.40.zip",
+      "bins": [
+        "bins/X2TC_Z01_V1.40/X2TC_Z01_V1.40.bin"
+      ],
+      "device_id": "X2TC_Z01",
+      "firmware_url": "X2TC_Z01_V1.40.zip",
+      "release_date": "2022/06/30",
+      "sha256": "5b1fb719f9a5002a64b2694259a2bf3a5d72715fdd4af2b2a8263199acb4334c",
+      "size": 43900,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TC_Z01_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/X2TC_Z02_V1.01.zip",
+      "bins": [
+        "bins/X2TC_Z02_V1.01/X2TC_Z02_V1.01.bin"
+      ],
+      "device_id": "X2TC_Z02",
+      "firmware_url": "X2TC_Z02_V1.01.zip",
+      "release_date": "2025/07/22",
+      "sha256": "73ac20811ec7f56c21d059d1b09abac5f6cb719258a147d34df427fa9491ad39",
+      "size": 52134,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TC_Z02_V1.01.zip",
+      "version": "V1.01"
+    },
+    {
+      "archive": "archives/X2TF_V1.40.zip",
+      "bins": [
+        "bins/X2TF_V1.40/X2TF_V1.40.bin"
+      ],
+      "device_id": "X2TF",
+      "firmware_url": "X2TF_V1.40.zip",
+      "release_date": "2022/08/22",
+      "sha256": "087992b6ce9afb6c50b7aa0615af4e7b2df20f3437e4e2330e256fe60ee92547",
+      "size": 42560,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TF_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/X2TN_V1.40.zip",
+      "bins": [
+        "bins/X2TN_V1.40/X2TN_V1.40.bin"
+      ],
+      "device_id": "X2TN",
+      "firmware_url": "X2TN_V1.40.zip",
+      "release_date": "2024/08/07",
+      "sha256": "b9fd22d1fdc00f09e28095410c0110746947c352ec920c5eabd09d1a8019d691",
+      "size": 44418,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TN_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/X2TN_Z01_V1.30.zip",
+      "bins": [
+        "bins/X2TN_Z01_V1.30/X2TN_Z01_V1.30.bin"
+      ],
+      "device_id": "X2TN_Z01",
+      "firmware_url": "X2TN_Z01_V1.30.zip",
+      "release_date": "2024/08/07",
+      "sha256": "399101bf6f1afe4300809cef2c135500582b5bb73da4adeadb2d44710483b604",
+      "size": 41139,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TN_Z01_V1.30.zip",
+      "version": "V1.30"
+    },
+    {
+      "archive": "archives/X2TO_V1.30.zip",
+      "bins": [
+        "bins/X2TO_V1.30/X2TO_V1.30.bin"
+      ],
+      "device_id": "X2TO",
+      "firmware_url": "X2TO_V1.30.zip",
+      "release_date": "2022/06/30",
+      "sha256": "ff41d5cf71872a52d0cd0a93657dc56ec5f3283ac2fa996c2bb1c9e94b260b7c",
+      "size": 37686,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TO_V1.30.zip",
+      "version": "V1.30"
+    },
+    {
+      "archive": "archives/X2TP_V1.30.zip",
+      "bins": [
+        "bins/X2TP_V1.30/X2TP_V1.30.bin"
+      ],
+      "device_id": "X2TP",
+      "firmware_url": "X2TP_V1.30.zip",
+      "release_date": "2022/08/02",
+      "sha256": "84b1e2694cb91f2bddbe600f02f633d4e6ac4d9e8539bee97769b84230c70b20",
+      "size": 38518,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TP_V1.30.zip",
+      "version": "V1.30"
+    },
+    {
+      "archive": "archives/X2TS_V1.40.zip",
+      "bins": [
+        "bins/X2TS_V1.40/X2TS_V1.40.bin"
+      ],
+      "device_id": "X2TS",
+      "firmware_url": "X2TS_V1.40.zip",
+      "release_date": "2022/06/30",
+      "sha256": "eff886c9f834788ab1d17a1bfde75e41f0e259a4be61edd45753e21bad70ce02",
+      "size": 40259,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TS_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/X2TS_Z01_V1.40.zip",
+      "bins": [
+        "bins/X2TS_Z01_V1.40/X2TS_Z01_V1.40.bin"
+      ],
+      "device_id": "X2TS_Z01",
+      "firmware_url": "X2TS_Z01_V1.40.zip",
+      "release_date": "2022/06/30",
+      "sha256": "c5dae0decc411aa11896739bfff74366bc921c05c01e52b8322043e6c80dbd07",
+      "size": 36277,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TS_Z01_V1.40.zip",
+      "version": "V1.04"
+    },
+    {
+      "archive": "archives/X3C_V1.35_APP.zip",
+      "bins": [
+        "bins/X3C_V1.35_APP/X3C_V1.35_APP.bin"
+      ],
+      "device_id": "X3C",
+      "firmware_url": "X3C_V1.35_APP.zip",
+      "release_date": "2025/07/16",
+      "sha256": "6261669bcda85b8d9d6f1a40cb2a15b089e2780af94061f606a602ab2aafacd3",
+      "size": 300740,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3C_V1.35_APP.zip",
+      "version": "V1.35"
+    },
+    {
+      "archive": "archives/X3F_V1.19_APP.zip",
+      "bins": [
+        "bins/X3F_V1.19_APP/X3F_V1.19_APP.bin"
+      ],
+      "device_id": "X3F",
+      "firmware_url": "X3F_V1.19_APP.zip",
+      "release_date": "2025/07/16",
+      "sha256": "a1f0ac0d33f856289f62be77914e65d90c6e57da44bce82b7358a7526f5e2ed7",
+      "size": 297711,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3F_V1.19_APP.zip",
+      "version": "V1.19"
+    },
+    {
+      "archive": "archives/X3L_V1.09_APP.zip",
+      "bins": [
+        "bins/X3L_V1.09_APP/X3L_V1.09_APP.bin"
+      ],
+      "device_id": "X3L",
+      "firmware_url": "X3L_V1.09_APP.zip",
+      "release_date": "2025/07/16",
+      "sha256": "ed1fe020a2a27b3508e11c19daf89be18ad5c006c30dfee69cf5c1412392dc8e",
+      "size": 295096,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3L_V1.09_APP.zip",
+      "version": "V1.09"
+    },
+    {
+      "archive": "archives/X3N_V1.22_APP.zip",
+      "bins": [
+        "bins/X3N_V1.22_APP/X3N_V1.22_APP.bin"
+      ],
+      "device_id": "X3N",
+      "firmware_url": "X3N_V1.22_APP.zip",
+      "release_date": "2025/07/16",
+      "sha256": "5b887ffe7dd5df9d6de47115575b81fe5b512c3d8bf9c37a65ff2cde0c9a640f",
+      "size": 297411,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3N_V1.22_APP.zip",
+      "version": "V1.22"
+    },
+    {
+      "archive": "archives/X3O_V1.09_APP.zip",
+      "bins": [
+        "bins/X3O_V1.09_APP/X3O_V1.09_APP.bin"
+      ],
+      "device_id": "X3O",
+      "firmware_url": "X3O_V1.09_APP.zip",
+      "release_date": "2025/07/16",
+      "sha256": "ea25ae9d371c7614f4a30de970d2967ff2ea22796d92503efbd5973cd055932f",
+      "size": 294531,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3O_V1.09_APP.zip",
+      "version": "V1.09"
+    },
+    {
+      "archive": "archives/X3S_V1.22_APP.zip",
+      "bins": [
+        "bins/X3S_V1.22_APP/X3S_V1.22_APP.bin"
+      ],
+      "device_id": "X3S",
+      "firmware_url": "X3S_V1.22_APP.zip",
+      "release_date": "2025/07/16",
+      "sha256": "148e446e2639343a6045b79e0c4f2f8e1e6da72f5da064791a0e4a13597255ab",
+      "size": 294532,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3S_V1.22_APP.zip",
+      "version": "V1.22"
+    },
+    {
+      "archive": "archives/XProIIC_V1.40.zip",
+      "bins": [
+        "bins/XProIIC_V1.40/XProIIC_V1.40.bin"
+      ],
+      "device_id": "XProIIC",
+      "firmware_url": "XProIIC_V1.40.zip",
+      "release_date": "2023/07/19",
+      "sha256": "3955df7dea61f3d26e6940e461b09a9cfac89d21dadad57323d2b8bea1996c83",
+      "size": 56079,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProIIC_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/XProIIF_V1.40.zip",
+      "bins": [
+        "bins/XProIIF_V1.40/XProIIF_V1.40.bin"
+      ],
+      "device_id": "XProIIF",
+      "firmware_url": "XProIIF_V1.40.zip",
+      "release_date": "2023/07/19",
+      "sha256": "6efd71ef3bddb11dab1289f96c99ca3ac8d25d97bbb19fb119e4b910c703829b",
+      "size": 52556,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProIIF_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/XProIIL_V1.40.zip",
+      "bins": [
+        "bins/XProIIL_V1.40/XProIIL_V1.40.bin"
+      ],
+      "device_id": "XProIIL",
+      "firmware_url": "XProIIL_V1.40.zip",
+      "release_date": "2023/07/19",
+      "sha256": "ccab7e8c70c8317309a0df80966f353cc80577972b81782dda1f5748e7d28368",
+      "size": 50780,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProIIL_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/XProIIN_V1.50.zip",
+      "bins": [
+        "bins/XProIIN_V1.50/XProIIN_V1.50.bin"
+      ],
+      "device_id": "XProIIN",
+      "firmware_url": "XProIIN_V1.50.zip",
+      "release_date": "2024/08/07",
+      "sha256": "a7dbceba73fcae13bd0954de0736794a09651807c76f5c119018ea67571adb6f",
+      "size": 51638,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProIIN_V1.50.zip",
+      "version": "V1.50"
+    },
+    {
+      "archive": "archives/XProIIO_V1.40.zip",
+      "bins": [
+        "bins/XProIIO_V1.40/XProIIO_V1.40.bin"
+      ],
+      "device_id": "XProIIO",
+      "firmware_url": "XProIIO_V1.40.zip",
+      "release_date": "2023/07/19",
+      "sha256": "62fd16852c4841b0fb7a4e268887036c4cfc3a06e2db9bb0dffc0a99c3dac9f3",
+      "size": 48310,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProIIO_V1.40.zip",
+      "version": "V1.40"
+    },
+    {
+      "archive": "archives/XProIIS_V1.30.zip",
+      "bins": [
+        "bins/XProIIS_V1.30/XProIIS_V1.30.bin"
+      ],
+      "device_id": "XProIIS",
+      "firmware_url": "XProIIS_V1.30.zip",
+      "release_date": "2023/07/19",
+      "sha256": "ea6029e6ab12db5a0e517ae8aecf615e76fc01eb728f999bfe6ce73e9bc8360d",
+      "size": 50796,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProIIS_V1.30.zip",
+      "version": "V1.30"
+    },
+    {
+      "archive": "archives/XProP_V1.2.zip",
+      "bins": [
+        "bins/XProP_V1.2/XProP_V1.2.bin"
+      ],
+      "device_id": "XProP",
+      "firmware_url": "XProP_V1.2.zip",
+      "release_date": "2020/11/07",
+      "sha256": "04eae400cd12ec7f21cae969e8cd03c5a3d7641f2670b8fad994feb71f6f0227",
+      "size": 32008,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XProP_V1.2.zip",
+      "version": "V1.20"
+    },
+    {
+      "archive": "archives/XRS_V1.00.zip",
+      "bins": [
+        "bins/XRS_V1.00/XRS_V1.00.bin"
+      ],
+      "device_id": "XRS",
+      "firmware_url": "XRS_V1.00.zip",
+      "release_date": "2025/7/23",
+      "sha256": "e29a3d3951ac582cb23f64251fc6025be6427543eeb69b0d26fa61c6096418be",
+      "size": 32991,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XRS_V1.00.zip",
+      "version": "V1.00"
+    },
+    {
+      "archive": "archives/XR_V1.00.zip",
+      "bins": [
+        "bins/XR_V1.00/XR_V1.00.bin"
+      ],
+      "device_id": "XR",
+      "firmware_url": "XR_V1.00.zip",
+      "release_date": "2025/7/23",
+      "sha256": "ca94dfa317d38de9cadb39c0af4a0a20b48b9692e1e777b4e18c7745604d9dcb",
+      "size": 37844,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/XR_V1.00.zip",
+      "version": "V1.00"
+    },
+    {
+      "archive": "archives/iT30ProC_V1.02.zip",
+      "bins": [
+        "bins/iT30ProC_V1.02/iT30ProC_V1.02.bin"
+      ],
+      "device_id": "iT30ProC",
+      "firmware_url": "iT30ProC_V1.02.zip",
+      "release_date": "2026/02/11",
+      "sha256": "a5816a2a8a08742781a7614f5a850a3691a4447ff0f2c7f3cc0fca8854a90b40",
+      "size": 274701,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProC_V1.02.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "archives/iT30ProF_V1.02.zip",
+      "bins": [
+        "bins/iT30ProF_V1.02/iT30ProF_V1.02.bin"
+      ],
+      "device_id": "iT30ProF",
+      "firmware_url": "iT30ProF_V1.02.zip",
+      "release_date": "2026/02/11",
+      "sha256": "54979ebb4817755774619ca42948b2ad3e0fc3945b755632e7fd24f3c69921c3",
+      "size": 271147,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProF_V1.02.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "archives/iT30ProL_V1.01.zip",
+      "bins": [
+        "bins/iT30ProL_V1.01/iT30ProL_V1.01.bin"
+      ],
+      "device_id": "iT30ProL",
+      "firmware_url": "iT30ProL_V1.01.zip",
+      "release_date": "2026/10/12",
+      "sha256": "8c26118ea0cb4ee8fea1fcb2efd50ec64ea12887813a2f11b841beb87894f9a4",
+      "size": 269412,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProL_V1.01.zip",
+      "version": "V1.01"
+    },
+    {
+      "archive": "archives/iT30ProN_V1.02.zip",
+      "bins": [
+        "bins/iT30ProN_V1.02/iT30ProN_V1.02.bin"
+      ],
+      "device_id": "iT30ProN",
+      "firmware_url": "iT30ProN_V1.02.zip",
+      "release_date": "2026/4/10",
+      "sha256": "30ade61b83379e9bbf353f789d8c31f72e68879158278823a4ed4c4382eefeb2",
+      "size": 269100,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProN_V1.02.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "archives/iT30ProO_V1.01.zip",
+      "bins": [
+        "bins/iT30ProO_V1.01/iT30ProO_V1.01.bin"
+      ],
+      "device_id": "iT30ProO",
+      "firmware_url": "iT30ProO_V1.01.zip",
+      "release_date": "2026/02/11",
+      "sha256": "82971d45b89b5f8fc5da9528d490ca305628fb2282cc67b6fdb180b9120aaf72",
+      "size": 268587,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProO_V1.01.zip",
+      "version": "V1.01"
+    },
+    {
+      "archive": "archives/iT30ProS_V1.07.zip",
+      "bins": [
+        "bins/iT30ProS_V1.07/iT30ProS_V1.07.bin"
+      ],
+      "device_id": "iT30ProS",
+      "firmware_url": "iT30ProS_V1.07.zip",
+      "release_date": "2026/02/11",
+      "sha256": "6ee4487aa5c45004aa56adbf9122b588bf0be608e49756bdd2a71c6c3c80b811",
+      "size": 277976,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProS_V1.07.zip",
+      "version": "V1.07"
+    },
+    {
+      "archive": "archives/iT32_V1.18.zip",
+      "bins": [
+        "bins/iT32_V1.18/iT32_V1.18.bin"
+      ],
+      "device_id": "iT32",
+      "firmware_url": "iT32_V1.18.zip",
+      "release_date": "2026/10/12",
+      "sha256": "b320074f0ae3be2e91b56c196ab3b8cd7319d088a8ce781558d34cafc3534741",
+      "size": 445357,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.18.zip",
+      "version": "V1.18"
+    },
+    {
+      "archive": "archives/iT32_V1.18_王者荣耀.zip",
+      "bins": [
+        "bins/iT32_V1.18_王者荣耀/iT32_V1.18_═⌡╒▀╚┘╥½.bin"
+      ],
+      "device_id": "iT32_Honor_of_Kings",
+      "firmware_url": "iT32_V1.18_王者荣耀.zip",
+      "release_date": "2026/10/12",
+      "sha256": "af75f502ce3de3b6570bd08311dfcd31b8879e9f3776e45216b8752dce17c1dc",
+      "size": 447513,
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.18_%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80.zip",
+      "version": "V1.18"
+    }
+  ],
+  "source": "https://www.godox.com/Downloads/G3_firmwares.json"
+}
