@@ -1,0 +1,1215 @@
+{
+  "base_url": "/Downloads/G3_V2.0_bins",
+  "content_sha256": "f75ea68e841bd7d5c546ddd0a58bb4d5e99e0969ed198bad84fb476db6ba9ae5",
+  "count": 30,
+  "docs_count": 30,
+  "firmwares": [
+    {
+      "archive": "P2400/archives/P2400_GDO_V2.2.zip",
+      "device_id": "P2400",
+      "doc": "P2400/docs/P2400_GDO_V2.2.pdf",
+      "doc_sha256": "fbd4a90dfc2acbe015512af0eaaa067d97e99c972107ff002108f8ac5d809d93",
+      "firmware_url": "P2400_GDO_V2.2.zip",
+      "release_date": "2022/11/23",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "01c01fe5df953d29d22499cdc8a2ffc2a40052489c7845857cdf40cf89fdf913",
+      "size": 51985,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、添加机内NTC异常检测。",
+        "language2": "1. To add the detection of NTC malfunction."
+      },
+      "update_contents_url": "P2400_GDO_V2.2.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/P2400_GDO_V2.2.zip",
+      "version": "V2.2"
+    },
+    {
+      "archive": "V100F/archives/V100F_V1.01.zip",
+      "device_id": "V100F",
+      "doc": "V100F/docs/V100F Firmware Instructions.pdf",
+      "doc_sha256": "5754491462fe64ffc68e8954be68ed4a9b2f39d24c8dcf2be791313f85cbc0e3",
+      "firmware_url": "V100F_V1.01.zip",
+      "release_date": "2025/11/26",
+      "seed_file": "",
+      "sha256": "a6d2299258384b1865496870303c8071c7e3a54661141fcdea8249a678bb3454",
+      "size": 332666,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：SU-1开关掉电存储；屏幕锁定掉电存储；可在菜单中关闭开机锁定，开机无需解锁。",
+        "language2": "New Features: SU-1 switch power-off memory; screen lock power-off memory; support disabling power-on lock in the menu (no unlock required on startup)."
+      },
+      "update_contents_url": "V100F Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100F_V1.01.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "V100N/archives/V100N_V1.02.zip",
+      "device_id": "V100N",
+      "doc": "V100N/docs/V100N Firmware Instructions.pdf",
+      "doc_sha256": "20a23eb24cea27ebf3d10f11f309ab686748004ce5daa9b36054c50e7131a12b",
+      "firmware_url": "V100N_V1.02.zip",
+      "release_date": "2026/4/10",
+      "seed_file": "",
+      "sha256": "f62cc81d09e038f04d4c5a649063620edefc8f06f8dee8aff27b70a8df99e289",
+      "size": 330141,
+      "source": "existing",
+      "update_contents": {
+        "language1": "修复闪光灯在尼康Z8和Z9相机上使用时漏闪的问题。",
+        "language2": "Fixed the intermittent misfiring issue when using the flash with Nikon Z8 and Z9 cameras."
+      },
+      "update_contents_url": "V100N Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100N_V1.02.zip",
+      "version": "V1.05"
+    },
+    {
+      "archive": "V100N/archives/V100N_V1.04.zip",
+      "device_id": "V100N",
+      "doc": "V100N/docs/V100N Firmware Instructions.pdf",
+      "doc_sha256": "20a23eb24cea27ebf3d10f11f309ab686748004ce5daa9b36054c50e7131a12b",
+      "firmware_url": "V100N_V1.04.zip",
+      "release_date": "2026/4/10",
+      "seed_file": "",
+      "sha256": "e3fc1d6ffc09e75a7e1eeb8313bb86b45a85c96b3a37346a3538265e8deded7f",
+      "size": 310265,
+      "source": "existing",
+      "update_contents": {
+        "language1": "修复闪光灯在尼康Z8和Z9相机上使用时漏闪的问题。",
+        "language2": "Fixed the intermittent misfiring issue when using the flash with Nikon Z8 and Z9 cameras."
+      },
+      "update_contents_url": "V100N Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100N_V1.04.zip",
+      "version": "V1.05"
+    },
+    {
+      "archive": "V100O/archives/V100O_V1.02.zip",
+      "device_id": "V100O",
+      "doc": "V100O/docs/V100O Firmware Instructions.pdf",
+      "doc_sha256": "c0688dbae7d400b4eb13ecc6582659cf2c9e169c91f91ac970282c1566a8b767",
+      "firmware_url": "V100O_V1.02.zip",
+      "release_date": "2025/11/26",
+      "seed_file": "",
+      "sha256": "e5fa72247a4a0cfa1e2bf9dbc61e5b36a43e90deb3ae44e74d25b8d0492c772c",
+      "size": 330873,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：SU-1开关掉电存储；屏幕锁定掉电存储；可在菜单中关闭开机锁定，开机无需解锁。",
+        "language2": "New Features: SU-1 switch power-off memory; screen lock power-off memory; support disabling power-on lock in the menu (no unlock required on startup)."
+      },
+      "update_contents_url": "V100O Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100O_V1.02.zip",
+      "version": "V1.04"
+    },
+    {
+      "archive": "V100S/archives/V100S_V1.04.zip",
+      "device_id": "V100S",
+      "doc": "V100S/docs/V100S Firmware Instructions.pdf",
+      "doc_sha256": "948f32edebe2efa5a34bff8ae63c443c657ed9c8622afdc552343c43a367ad5c",
+      "firmware_url": "V100S_V1.04.zip",
+      "release_date": "2025/11/26",
+      "seed_file": "",
+      "sha256": "dafd7858525049c85564bdc6775943a5f0ccbb5317698637bab36969e265b332",
+      "size": 339035,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：SU-1开关掉电存储；屏幕锁定掉电存储；可在菜单中关闭开机锁定，开机无需解锁。",
+        "language2": "New Features: SU-1 switch power-off memory; screen lock power-off memory; support disabling power-on lock in the menu (no unlock required on startup)."
+      },
+      "update_contents_url": "V100S Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V100S_V1.04.zip",
+      "version": "V1.06"
+    },
+    {
+      "archive": "V480C/archives/V480C_V1.01.zip",
+      "device_id": "V480C",
+      "doc": "V480C/docs/V480C Firmware Instructions.pdf",
+      "doc_sha256": "b9e99d6207a6cab9f2afd501788adf05e745ee5a6cc29bfa1dde77926ff26a59",
+      "firmware_url": "V480C_V1.01.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "ec83b13358f136a59febccdbeadc7116642c84d3f29a7ddc664d1b5b4cf6ac1c",
+      "size": 308357,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。菜单增加无线引闪距离，可选择近距离引闪。\n2.解决佳能R1、R6 Mark III、R50 V、PowerShot V1相机高速同步兼容问题。",
+        "language2": "1. New Features: Screen lock power-off memory. Support disabling power-on lock in the menu (no unlock required on startup).Added wireless flash triggering distance options in the menu, allowing selection of short-range triggering.\n2. Resolves high-speed sync compatibility issues with Canon R1, R6 Mark III, R50 V, and PowerShot V1 cameras."
+      },
+      "update_contents_url": "V480C Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480C_V1.01.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "V480F/archives/V480F_V1.01.zip",
+      "device_id": "V480F",
+      "doc": "V480F/docs/V480F Firmware Instructions.pdf",
+      "doc_sha256": "bbf8c947f44652dcfe6cdce5f41c956545d2fe469464db86f30241b0b9237f91",
+      "firmware_url": "V480F_V1.01.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "ee173e376579267a8cdc48a84a999d9511d30ae9793c423c5ed468adaf90a9c0",
+      "size": 304978,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。菜单增加无线引闪距离，可选择近距离引闪。",
+        "language2": "New Features: Screen lock power-off memory.Support disabling power-on lock in the menu (no unlock required on startup).Added wireless flash triggering distance options in the menu, allowing selection of short-range triggering."
+      },
+      "update_contents_url": "V480F Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480F_V1.01.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "V480N/archives/V480N_V1.01.zip",
+      "device_id": "V480N",
+      "doc": "V480N/docs/V480N Firmware Instructions.pdf",
+      "doc_sha256": "3fa4df49fa339782504e20d24a24aef85c25069304038c695b6b89f90961444f",
+      "firmware_url": "V480N_V1.01.zip",
+      "release_date": "2026/4/10",
+      "seed_file": "",
+      "sha256": "5fd29139fa1a6daf068e542b6a29d408e5e2a30ddf0fab4efeac695340d65e38",
+      "size": 302174,
+      "source": "existing",
+      "update_contents": {
+        "language1": "修复闪光灯在尼康Z8和Z9相机上使用时漏闪的问题。",
+        "language2": "Fixed the intermittent misfiring issue when using the flash with Nikon Z8 and Z9 cameras."
+      },
+      "update_contents_url": "V480N Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480N_V1.01.zip",
+      "version": "V1.04"
+    },
+    {
+      "archive": "V480N/archives/V480N_V1.03.zip",
+      "device_id": "V480N",
+      "doc": "V480N/docs/V480N Firmware Instructions.pdf",
+      "doc_sha256": "3fa4df49fa339782504e20d24a24aef85c25069304038c695b6b89f90961444f",
+      "firmware_url": "V480N_V1.03.zip",
+      "release_date": "2026/4/10",
+      "seed_file": "",
+      "sha256": "610ae22b7abb18b4db56f81fecf441481c1c0e376bb3e692eb9f50733c1cde0f",
+      "size": 282065,
+      "source": "existing",
+      "update_contents": {
+        "language1": "修复闪光灯在尼康Z8和Z9相机上使用时漏闪的问题。",
+        "language2": "Fixed the intermittent misfiring issue when using the flash with Nikon Z8 and Z9 cameras."
+      },
+      "update_contents_url": "V480N Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480N_V1.03.zip",
+      "version": "V1.04"
+    },
+    {
+      "archive": "V480O/archives/V480O_V1.01.zip",
+      "device_id": "V480O",
+      "doc": "V480O/docs/V480O Firmware Instructions.pdf",
+      "doc_sha256": "217f1c4dfff9d4377525872967af209bf80f83e3de0a0701c4a3d270a9369329",
+      "firmware_url": "V480O_V1.01.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "a703f634f84bd92f05c4c37015f518b1fd432c4c009e8e0dff1e0e39f71cace0",
+      "size": 302487,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。菜单增加无线引闪距离，可选择近距离引闪。",
+        "language2": "New Features: Screen lock power-off memory.Support disabling power-on lock in the menu (no unlock required on startup).Added wireless flash triggering distance options in the menu, allowing selection of short-range triggering."
+      },
+      "update_contents_url": "V480O Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480O_V1.01.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "V480S/archives/V480S_V1.01.zip",
+      "device_id": "V480S",
+      "doc": "V480S/docs/V480S Firmware Instructions.pdf",
+      "doc_sha256": "ec065c9829ffcd3498c095db9c95fd6e74884203c9de36966240075ce09ffa6f",
+      "firmware_url": "V480S_V1.01.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "963ca7e90d3717c05c8834f39af6d8aaa45e15db7d78c2e0a46b04316b83ea74",
+      "size": 311438,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。菜单增加无线引闪距离，可选择近距离引闪。",
+        "language2": "New Features: Screen lock power-off memory.Support disabling power-on lock in the menu (no unlock required on startup).Added wireless flash triggering distance options in the menu, allowing selection of short-range triggering."
+      },
+      "update_contents_url": "V480S Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V480S_V1.01.zip",
+      "version": "V1.03"
+    },
+    {
+      "archive": "X2TC_Z02/archives/X2TC_Z02_V1.38.zip",
+      "device_id": "X2TC_Z02",
+      "doc": "X2TC_Z02/docs/X2TC_Z02_V1.38.pdf",
+      "doc_sha256": "2f7379cb4310e0896ae82768d1937dfa1fe43f6744f6cb799cafc592e5d01ad0",
+      "firmware_url": "X2TC_Z02_V1.38.zip",
+      "release_date": "2024/12/05",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "1df115d0469618e64446dc37b9457d41b7a43cc0af40fc60fda9ca4311bb0de8",
+      "size": 52539,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1. 修复电池电量指示的问题。\n2. 优化与相机的通信。",
+        "language2": "1. Bug fixed, the Battery level detection;\n2. To optimize camera connectivity."
+      },
+      "update_contents_url": "X2TC_Z02_V1.38.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X2TC_Z02_V1.38.zip",
+      "version": "V1.38"
+    },
+    {
+      "archive": "X3C/archives/X3C_V1.26_APP.zip",
+      "device_id": "X3C",
+      "doc": "X3C/docs/X3C_V1.26_APP.pdf",
+      "doc_sha256": "708871838e1ff9b5501d1134a540cf93911be91fe9d28b802ed7fe6a6c6ce2f3",
+      "firmware_url": "X3C_V1.26_APP.zip",
+      "release_date": "2024/10/22",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "6ce3f5ca62ad13fce88132f46ad00708bfe53f82f8d7a1cca6f0f713d93deed0",
+      "size": 299061,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、优化与相机的通信",
+        "language2": "1. To optimize camera connectivity."
+      },
+      "update_contents_url": "X3C_V1.26_APP.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3C_V1.26_APP.zip",
+      "version": "V1.26"
+    },
+    {
+      "archive": "X3F/archives/X3F_V1.11_APP.zip",
+      "device_id": "X3F",
+      "doc": "X3F/docs/X3F_V1.11_APP.pdf",
+      "doc_sha256": "c865a591d84bc2542fa609ad76ef9e592015f61976bb9aef7364b1cfc0315ced",
+      "firmware_url": "X3F_V1.11_APP.zip",
+      "release_date": "2024/09/06",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "f4800b5140a9e539c5f4670ca09df4ef37e5da1dd2cd6d6f7efb56b28ef5946c",
+      "size": 295915,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、优化与相机的通信",
+        "language2": "1. To optimize camera connectivity."
+      },
+      "update_contents_url": "X3F_V1.11_APP.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3F_V1.11_APP.zip",
+      "version": "V1.11"
+    },
+    {
+      "archive": "X3L/archives/X3L_V1.02_APP.zip",
+      "device_id": "X3L",
+      "doc": "X3L/docs/X3L_V1.02_APP.pdf",
+      "doc_sha256": "9531a7e34fe714f85404f99ab9e9ff1c06e27d8d5660de84660023f1436928af",
+      "firmware_url": "X3L_V1.02_APP.zip",
+      "release_date": "2024/09/06",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "e6e980ecc6a641ff00a0c545814ae7115a41acbfb63b3b79ee8ed64439b4c9a4",
+      "size": 293442,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、优化与相机的通信",
+        "language2": "1. To optimize camera connectivity."
+      },
+      "update_contents_url": "X3L_V1.02_APP.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3L_V1.02_APP.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "X3N/archives/X3N_V1.15_APP.zip",
+      "device_id": "X3N",
+      "doc": "X3N/docs/X3N_V1.15_APP.pdf",
+      "doc_sha256": "6da139f7b20e2a9f41541c4d16412b5484177e4ac9f4f60b431038996a7615c0",
+      "firmware_url": "X3N_V1.15_APP.zip",
+      "release_date": "2024/09/06",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "1361d4766592f510cf96f196a9aecfaf0385597a6d2dd9a2f15d671bac6b38fc",
+      "size": 295761,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、优化与相机的通信",
+        "language2": "1. To optimize camera connectivity."
+      },
+      "update_contents_url": "X3N_V1.15_APP.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3N_V1.15_APP.zip",
+      "version": "V1.15"
+    },
+    {
+      "archive": "X3O/archives/X3O_V1.02_APP.zip",
+      "device_id": "X3O",
+      "doc": "X3O/docs/X3O_V1.02_APP.pdf",
+      "doc_sha256": "6d58a569602ca4106663d40e0423edc4bc824942725e0635f0845edf12033597",
+      "firmware_url": "X3O_V1.02_APP.zip",
+      "release_date": "2024/09/06",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "f0c7dcd869cbe225d18a70c069fc1047ad9de12fff66da4da009a363a560bc3a",
+      "size": 292872,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、优化与相机的通信",
+        "language2": "1. To optimize camera connectivity."
+      },
+      "update_contents_url": "X3O_V1.02_APP.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3O_V1.02_APP.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "X3S/archives/X3S_V1.15_APP.zip",
+      "device_id": "X3S",
+      "doc": "X3S/docs/X3S_V1.15_APP.pdf",
+      "doc_sha256": "d99b1dd54d5d7a4f2313dcd275649a7a9f8f4ab877456673118da72ef3548da1",
+      "firmware_url": "X3S_V1.15_APP.zip",
+      "release_date": "2024/09/02",
+      "seed_file": "G3_firmware_20241219.json",
+      "sha256": "2c191a0eb2dc6388fb6552f51c95714ddfcbd2c4cdb0400d0347a5fd203a1308",
+      "size": 292667,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1、优化与相机的通信",
+        "language2": "1. To optimize camera connectivity."
+      },
+      "update_contents_url": "X3S_V1.15_APP.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3S_V1.15_APP.zip",
+      "version": "V1.15"
+    },
+    {
+      "archive": "iT30ProC/archives/iT30ProC_V1.01.zip",
+      "device_id": "iT30ProC",
+      "doc": "iT30ProC/docs/iT30ProC Firmware Instructions.pdf",
+      "doc_sha256": "cef756b26df5b2abcdfe1127931bdedf33fde16a5c4780116aeceebbc29e8266",
+      "firmware_url": "iT30ProC_V1.01.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "7079578a4ea1ef6735e27d4f6d041c6267bb378ac1f996c4d8cd21f3a44f2e56",
+      "size": 293688,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。\n2.解决佳能R1、R6 Mark III、R50 V、PowerShot V1相机高速同步兼容问题。",
+        "language2": "1. New Features: screen lock power-off memory. support disabling power-on lock in the menu (no unlock required on startup).\n2. Resolves high-speed sync compatibility issues with Canon R1, R6 Mark III, R50 V, and PowerShot V1 cameras."
+      },
+      "update_contents_url": "iT30ProC Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProC_V1.01.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "iT30ProF/archives/iT30ProF_V1.01.zip",
+      "device_id": "iT30ProF",
+      "doc": "iT30ProF/docs/iT30ProF Firmware Instructions.pdf",
+      "doc_sha256": "0e5a4f97c7676dc8326044515d3a221eebd605be074a942639dae9f6ad090d76",
+      "firmware_url": "iT30ProF_V1.01.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "cb9422aeb475b128f0b8094f0e2c13fdb5fcb0f1633c709cdd7ccd6b164f7a14",
+      "size": 290199,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。",
+        "language2": "New Features: screen lock power-off memory. support disabling power-on lock in the menu (no unlock required on startup)."
+      },
+      "update_contents_url": "iT30ProF Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProF_V1.01.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "iT30ProN/archives/iT30ProN_V1.00.zip",
+      "device_id": "iT30ProN",
+      "doc": "iT30ProN/docs/iT30ProN Firmware Instructions.pdf",
+      "doc_sha256": "97ee06ec838910f4f338c4de83732ef13bbc137549cb12978655404f593ae342",
+      "firmware_url": "iT30ProN_V1.00.zip",
+      "release_date": "2026/4/10",
+      "seed_file": "",
+      "sha256": "000e6ee6dea4f9d04176bddbd9b4ef87c21a6fc4577608f1ec662d34108d36aa",
+      "size": 288294,
+      "source": "existing",
+      "update_contents": {
+        "language1": "修复闪光灯在尼康Z8和Z9相机上使用时漏闪的问题。",
+        "language2": "Fixed the intermittent misfiring issue when using the flash with Nikon Z8 and Z9 cameras."
+      },
+      "update_contents_url": "iT30ProN Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProN_V1.00.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "iT30ProN/archives/iT30ProN_V1.01.zip",
+      "device_id": "iT30ProN",
+      "doc": "iT30ProN/docs/iT30ProN Firmware Instructions.pdf",
+      "doc_sha256": "97ee06ec838910f4f338c4de83732ef13bbc137549cb12978655404f593ae342",
+      "firmware_url": "iT30ProN_V1.01.zip",
+      "release_date": "2026/4/10",
+      "seed_file": "",
+      "sha256": "690cfb6cef074c4253e41b447d003de2c33394f37cf82186c2eb97c252298e88",
+      "size": 269069,
+      "source": "existing",
+      "update_contents": {
+        "language1": "修复闪光灯在尼康Z8和Z9相机上使用时漏闪的问题。",
+        "language2": "Fixed the intermittent misfiring issue when using the flash with Nikon Z8 and Z9 cameras."
+      },
+      "update_contents_url": "iT30ProN Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProN_V1.01.zip",
+      "version": "V1.02"
+    },
+    {
+      "archive": "iT30ProO/archives/iT30ProO_V1.00.zip",
+      "device_id": "iT30ProO",
+      "doc": "iT30ProO/docs/iT30ProO Firmware Instructions.pdf",
+      "doc_sha256": "0768e5f996a9f527a027191ddd0dfcc745e06bdaebbe8be9e814b3d202fe031f",
+      "firmware_url": "iT30ProO_V1.00.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "8e871e3bb6e91bda752e2970192b4f17659d2c28a043373a4d2ffebc29a64bb2",
+      "size": 287856,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。",
+        "language2": "New Features: screen lock power-off memory. support disabling power-on lock in the menu (no unlock required on startup)."
+      },
+      "update_contents_url": "iT30ProO Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProO_V1.00.zip",
+      "version": "V1.01"
+    },
+    {
+      "archive": "iT30ProS/archives/iT30ProS_V1.06.zip",
+      "device_id": "iT30ProS",
+      "doc": "iT30ProS/docs/iT30ProS Firmware Instructions.pdf",
+      "doc_sha256": "ad0c9cfe5825d8f937f1102fd3274f5837bf1fe54cbbef4cc34b3a718b6d183f",
+      "firmware_url": "iT30ProS_V1.06.zip",
+      "release_date": "2026/02/11",
+      "seed_file": "",
+      "sha256": "fe74e6e0e7be4f900eb28164c0a6f6948b54142c92fd6993f679a401672bd614",
+      "size": 296998,
+      "source": "existing",
+      "update_contents": {
+        "language1": "新增功能：屏幕锁定掉电存储。可在菜单中关闭开机锁定，开机无需解锁。",
+        "language2": "New Features: screen lock power-off memory. support disabling power-on lock in the menu (no unlock required on startup)."
+      },
+      "update_contents_url": "iT30ProS Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProS_V1.06.zip",
+      "version": "V1.07"
+    },
+    {
+      "archive": "iT32_Honor_of_Kings/archives/iT32_V1.14_王者荣耀.zip",
+      "device_id": "iT32_Honor_of_Kings",
+      "doc": "iT32_Honor_of_Kings/docs/iT32 Firmware Instructions.pdf",
+      "doc_sha256": "5a951a62e42ebb108d8952c69a770b80c53de472adb60dd7f175a72d5b22038d",
+      "firmware_url": "iT32_V1.14_王者荣耀.zip",
+      "release_date": "2026/10/12",
+      "seed_file": "",
+      "sha256": "17d1ee5b6825a298a495cc61c1c13d620f2ac045a80d095bf3c0e1afdc7b0b6e",
+      "size": 390685,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.修复X5C、X5Cm在相机Auto模式不能引闪从机的问题。\n2.修复与徕卡M11相机的兼容问题。",
+        "language2": "1.Fixed an issue where the X5C and X5Cm failed to trigger slave flashes when the camera was set to Auto mode.\n2.Improved compatibility with the Leica M11 camera."
+      },
+      "update_contents_url": "iT32 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.14_%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80.zip",
+      "version": "V1.18"
+    },
+    {
+      "archive": "iT32/archives/iT32_V1.16.zip",
+      "device_id": "iT32",
+      "doc": "iT32/docs/iT32 Firmware Instructions.pdf",
+      "doc_sha256": "5a951a62e42ebb108d8952c69a770b80c53de472adb60dd7f175a72d5b22038d",
+      "firmware_url": "iT32_V1.16.zip",
+      "release_date": "2026/10/12",
+      "seed_file": "",
+      "sha256": "1e82412f40534a8d48a29873a434f5c28f2f17a7d06ea1ba41a686d9cff31899",
+      "size": 442807,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.修复X5C、X5Cm在相机Auto模式不能引闪从机的问题。\n2.修复与徕卡M11相机的兼容问题。",
+        "language2": "1.Fixed an issue where the X5C and X5Cm failed to trigger slave flashes when the camera was set to Auto mode.\n2.Improved compatibility with the Leica M11 camera."
+      },
+      "update_contents_url": "iT32 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.16.zip",
+      "version": "V1.18"
+    },
+    {
+      "archive": "iT32_Honor_of_Kings/archives/iT32_V1.16_王者荣耀.zip",
+      "device_id": "iT32_Honor_of_Kings",
+      "doc": "iT32_Honor_of_Kings/docs/iT32 Firmware Instructions.pdf",
+      "doc_sha256": "5a951a62e42ebb108d8952c69a770b80c53de472adb60dd7f175a72d5b22038d",
+      "firmware_url": "iT32_V1.16_王者荣耀.zip",
+      "release_date": "2026/10/12",
+      "seed_file": "",
+      "sha256": "2058bf12142551eac73e74b3524b29f23fac0ab48183ac3c6ebbff0d3c7dda2e",
+      "size": 444952,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.修复X5C、X5Cm在相机Auto模式不能引闪从机的问题。\n2.修复与徕卡M11相机的兼容问题。",
+        "language2": "1.Fixed an issue where the X5C and X5Cm failed to trigger slave flashes when the camera was set to Auto mode.\n2.Improved compatibility with the Leica M11 camera."
+      },
+      "update_contents_url": "iT32 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.16_%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80.zip",
+      "version": "V1.18"
+    },
+    {
+      "archive": "iT32/archives/iT32_V1.17.zip",
+      "device_id": "iT32",
+      "doc": "iT32/docs/iT32 Firmware Instructions.pdf",
+      "doc_sha256": "5a951a62e42ebb108d8952c69a770b80c53de472adb60dd7f175a72d5b22038d",
+      "firmware_url": "iT32_V1.17.zip",
+      "release_date": "2026/10/12",
+      "seed_file": "",
+      "sha256": "0da3b32b1eea3df921137488664d98e8ca7e08ea74b59cd154f7baf2933b656b",
+      "size": 442574,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.修复X5C、X5Cm在相机Auto模式不能引闪从机的问题。\n2.修复与徕卡M11相机的兼容问题。",
+        "language2": "1.Fixed an issue where the X5C and X5Cm failed to trigger slave flashes when the camera was set to Auto mode.\n2.Improved compatibility with the Leica M11 camera."
+      },
+      "update_contents_url": "iT32 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.17.zip",
+      "version": "V1.18"
+    },
+    {
+      "archive": "iT32_Honor_of_Kings/archives/iT32_V1.17_王者荣耀.zip",
+      "device_id": "iT32_Honor_of_Kings",
+      "doc": "iT32_Honor_of_Kings/docs/iT32 Firmware Instructions.pdf",
+      "doc_sha256": "5a951a62e42ebb108d8952c69a770b80c53de472adb60dd7f175a72d5b22038d",
+      "firmware_url": "iT32_V1.17_王者荣耀.zip",
+      "release_date": "2026/10/12",
+      "seed_file": "",
+      "sha256": "2079c93d4a57fcd4e143d01c63387006ba7806b23c1f9a8d02ff7e39b53d939d",
+      "size": 444644,
+      "source": "existing",
+      "update_contents": {
+        "language1": "1.修复X5C、X5Cm在相机Auto模式不能引闪从机的问题。\n2.修复与徕卡M11相机的兼容问题。",
+        "language2": "1.Fixed an issue where the X5C and X5Cm failed to trigger slave flashes when the camera was set to Auto mode.\n2.Improved compatibility with the Leica M11 camera."
+      },
+      "update_contents_url": "iT32 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32_V1.17_%E7%8E%8B%E8%80%85%E8%8D%A3%E8%80%80.zip",
+      "version": "V1.18"
+    }
+  ],
+  "layout": "device",
+  "search_report": [
+    {
+      "candidates_available": 36,
+      "current_file": "X3C_V1.35_APP.zip",
+      "current_version": "V1.35",
+      "device_id": "X3C",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 23,
+      "current_file": "X3N_V1.22_APP.zip",
+      "current_version": "V1.22",
+      "device_id": "X3N",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 23,
+      "current_file": "X3S_V1.22_APP.zip",
+      "current_version": "V1.22",
+      "device_id": "X3S",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 20,
+      "current_file": "X3F_V1.19_APP.zip",
+      "current_version": "V1.19",
+      "device_id": "X3F",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 10,
+      "current_file": "X3O_V1.09_APP.zip",
+      "current_version": "V1.09",
+      "device_id": "X3O",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 10,
+      "current_file": "X3L_V1.09_APP.zip",
+      "current_version": "V1.09",
+      "device_id": "X3L",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "XProIIC_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "XProIIC",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "XProIIN_V1.50.zip",
+      "current_version": "V1.50",
+      "device_id": "XProIIN",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 32,
+      "current_file": "XProIIS_V1.30.zip",
+      "current_version": "V1.30",
+      "device_id": "XProIIS",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "XProIIF_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "XProIIF",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "XProIIO_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "XProIIO",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "XProIIL_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "XProIIL",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 22,
+      "current_file": "XProP_V1.2.zip",
+      "current_version": "V1.20",
+      "device_id": "XProP",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "X2TC_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "X2TC",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "X2TN_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "X2TN",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "X2TS_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "X2TS",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "X2TF_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "X2TF",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 32,
+      "current_file": "X2TO_V1.30.zip",
+      "current_version": "V1.30",
+      "device_id": "X2TO",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 32,
+      "current_file": "X2TP_V1.30.zip",
+      "current_version": "V1.30",
+      "device_id": "X2TP",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 41,
+      "current_file": "X2TC_Z01_V1.40.zip",
+      "current_version": "V1.40",
+      "device_id": "X2TC_Z01",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 32,
+      "current_file": "X2TN_Z01_V1.30.zip",
+      "current_version": "V1.30",
+      "device_id": "X2TN_Z01",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 46,
+      "current_file": "X2TS_Z01_V1.40.zip",
+      "current_version": "V1.04",
+      "device_id": "X2TS_Z01",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "X2TC_Z02_V1.01.zip",
+      "current_version": "V1.01",
+      "device_id": "X2TC_Z02",
+      "found": 1,
+      "probes": 3,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 1,
+      "current_file": "XR_V1.00.zip",
+      "current_version": "V1.00",
+      "device_id": "XR",
+      "found": 0,
+      "probes": 1,
+      "stopped_after_misses": 1
+    },
+    {
+      "candidates_available": 1,
+      "current_file": "XRS_V1.00.zip",
+      "current_version": "V1.00",
+      "device_id": "XRS",
+      "found": 0,
+      "probes": 1,
+      "stopped_after_misses": 1
+    },
+    {
+      "candidates_available": 27,
+      "current_file": "X1RC_V26.zip",
+      "current_version": "V26",
+      "device_id": "X1RC",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 23,
+      "current_file": "X1RN_V22.zip",
+      "current_version": "V22",
+      "device_id": "X1RN",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 6,
+      "current_file": "X1RS_V05.zip",
+      "current_version": "V05",
+      "device_id": "X1RS",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 23,
+      "current_file": "WMicS1_TX_V2.00_20.zip",
+      "current_version": "V2.00_20",
+      "device_id": "WMicS1_TX",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 24,
+      "current_file": "WMicS1_RX_V2.00_21.zip",
+      "current_version": "V2.00_21",
+      "device_id": "WMicS1_RX",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 10,
+      "current_file": "P2400_GODOX_V2.7.zip",
+      "current_version": "V2.7",
+      "device_id": "P2400",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "AD100Pro_V1.2.zip",
+      "current_version": "V1.2",
+      "device_id": "AD100Pro",
+      "found": 0,
+      "probes": 3,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 8,
+      "current_file": "AD200Pro_V1.6.zip",
+      "current_version": "V1.6",
+      "device_id": "AD200Pro",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 8,
+      "current_file": "AD200Pro_A_V1.6(for Version A).zip",
+      "current_version": "V1.6",
+      "device_id": "AD200Pro_A",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 5,
+      "current_file": "AD200ProII_V1.03.zip",
+      "current_version": "V1.03",
+      "device_id": "AD200ProII",
+      "found": 0,
+      "probes": 4,
+      "stopped_after_misses": 4
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "AD300Pro_V1.2.zip",
+      "current_version": "V1.2",
+      "device_id": "AD300Pro",
+      "found": 0,
+      "probes": 3,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 6,
+      "current_file": "AD400Pro_V1.4.zip",
+      "current_version": "V1.4",
+      "device_id": "AD400Pro",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 9,
+      "current_file": "AD600ProII_V1.07.zip",
+      "current_version": "V1.07",
+      "device_id": "AD600ProII",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "AD1200Pro_V1.2.zip",
+      "current_version": "V1.2",
+      "device_id": "AD1200Pro",
+      "found": 0,
+      "probes": 3,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "Lux_Master_V1.02.zip",
+      "current_version": "V1.02",
+      "device_id": "Lux_Master",
+      "found": 0,
+      "probes": 3,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 11,
+      "current_file": "V1C_V1.9.zip",
+      "current_version": "V1.9",
+      "device_id": "V1C",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 8,
+      "current_file": "V1N_V1.6.zip",
+      "current_version": "V1.6",
+      "device_id": "V1N",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 10,
+      "current_file": "V1S_V1.8.zip",
+      "current_version": "V1.8",
+      "device_id": "V1S",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 5,
+      "current_file": "V1F_V1.3.zip",
+      "current_version": "V1.3",
+      "device_id": "V1F",
+      "found": 0,
+      "probes": 4,
+      "stopped_after_misses": 4
+    },
+    {
+      "candidates_available": 5,
+      "current_file": "V1O_V1.3.zip",
+      "current_version": "V1.3",
+      "device_id": "V1O",
+      "found": 0,
+      "probes": 4,
+      "stopped_after_misses": 4
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "V1P_V1.2.zip",
+      "current_version": "V1.2",
+      "device_id": "V1P",
+      "found": 0,
+      "probes": 3,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 5,
+      "current_file": "V860IIIC_V1.3.zip",
+      "current_version": "V1.3",
+      "device_id": "V860IIIC",
+      "found": 0,
+      "probes": 4,
+      "stopped_after_misses": 4
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "V860IIIN_V1.1.zip",
+      "current_version": "V1.1",
+      "device_id": "V860IIIN",
+      "found": 0,
+      "probes": 2,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "V860IIIS_V1.1.zip",
+      "current_version": "V1.1",
+      "device_id": "V860IIIS",
+      "found": 0,
+      "probes": 2,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "V860IIIF_V1.1.zip",
+      "current_version": "V1.1",
+      "device_id": "V860IIIF",
+      "found": 0,
+      "probes": 2,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "V860IIIO_V1.1.zip",
+      "current_version": "V1.1",
+      "device_id": "V860IIIO",
+      "found": 0,
+      "probes": 2,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 12,
+      "current_file": "V100C_V1.11.zip",
+      "current_version": "V1.11",
+      "device_id": "V100C",
+      "found": 0,
+      "probes": 5,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 6,
+      "current_file": "V100N_V1.05.zip",
+      "current_version": "V1.05",
+      "device_id": "V100N",
+      "found": 2,
+      "probes": 6,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 7,
+      "current_file": "V100S_V1.06.zip",
+      "current_version": "V1.06",
+      "device_id": "V100S",
+      "found": 1,
+      "probes": 7,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "V100F_V1.03.zip",
+      "current_version": "V1.03",
+      "device_id": "V100F",
+      "found": 1,
+      "probes": 4,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 5,
+      "current_file": "V100O_V1.04.zip",
+      "current_version": "V1.04",
+      "device_id": "V100O",
+      "found": 1,
+      "probes": 5,
+      "stopped_after_misses": 3
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "V480C_V1.03.zip",
+      "current_version": "V1.03",
+      "device_id": "V480C",
+      "found": 1,
+      "probes": 4,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 5,
+      "current_file": "V480N_V1.04.zip",
+      "current_version": "V1.04",
+      "device_id": "V480N",
+      "found": 2,
+      "probes": 5,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "V480S_V1.03.zip",
+      "current_version": "V1.03",
+      "device_id": "V480S",
+      "found": 1,
+      "probes": 4,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "V480F_V1.03.zip",
+      "current_version": "V1.03",
+      "device_id": "V480F",
+      "found": 1,
+      "probes": 4,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 4,
+      "current_file": "V480O_V1.03.zip",
+      "current_version": "V1.03",
+      "device_id": "V480O",
+      "found": 1,
+      "probes": 4,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 2,
+      "current_file": "V1midN_V1.01.zip",
+      "current_version": "V1.01",
+      "device_id": "V1midN",
+      "found": 0,
+      "probes": 2,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "iT30ProC_V1.02.zip",
+      "current_version": "V1.02",
+      "device_id": "iT30ProC",
+      "found": 1,
+      "probes": 3,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "iT30ProN_V1.02.zip",
+      "current_version": "V1.02",
+      "device_id": "iT30ProN",
+      "found": 2,
+      "probes": 3,
+      "stopped_after_misses": 1
+    },
+    {
+      "candidates_available": 8,
+      "current_file": "iT30ProS_V1.07.zip",
+      "current_version": "V1.07",
+      "device_id": "iT30ProS",
+      "found": 1,
+      "probes": 6,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 3,
+      "current_file": "iT30ProF_V1.02.zip",
+      "current_version": "V1.02",
+      "device_id": "iT30ProF",
+      "found": 1,
+      "probes": 3,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 2,
+      "current_file": "iT30ProO_V1.01.zip",
+      "current_version": "V1.01",
+      "device_id": "iT30ProO",
+      "found": 1,
+      "probes": 2,
+      "stopped_after_misses": 1
+    },
+    {
+      "candidates_available": 2,
+      "current_file": "iT30ProL_V1.01.zip",
+      "current_version": "V1.01",
+      "device_id": "iT30ProL",
+      "found": 0,
+      "probes": 2,
+      "stopped_after_misses": 2
+    },
+    {
+      "candidates_available": 19,
+      "current_file": "iT32_V1.18.zip",
+      "current_version": "V1.18",
+      "device_id": "iT32",
+      "found": 2,
+      "probes": 7,
+      "stopped_after_misses": 5
+    },
+    {
+      "candidates_available": 19,
+      "current_file": "iT32_V1.18_王者荣耀.zip",
+      "current_version": "V1.18",
+      "device_id": "iT32_Honor_of_Kings",
+      "found": 3,
+      "probes": 9,
+      "stopped_after_misses": 5
+    }
+  ],
+  "seed_sources": [
+    "G3_firmware_20241219.json"
+  ],
+  "source": "https://www.godox.com/Downloads/G3_firmwares.json"
+}

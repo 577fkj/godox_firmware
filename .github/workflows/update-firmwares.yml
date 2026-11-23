@@ -73,9 +73,10 @@ jobs:
             echo "- 更新时间：$(date -u '+%Y-%m-%d %H:%M UTC')"
             echo "- 内容指纹：$TAG"
           } > release_notes.md
+          mapfile -t ASSETS < <(python -c "import json;m=json.load(open('firmwares/manifest.json',encoding='utf-8'));p={'firmwares/'+e['archive'] for e in m['firmwares']}|{'firmwares/'+e['doc'] for e in m['firmwares'] if e.get('doc')};print('\n'.join(sorted(p)))")
           gh release create "$TAG" \
             --title "Godox firmware $TAG" \
             --notes-file release_notes.md \
             firmwares/manifest.json \
             firmwares/source_manifest.json \
-            firmwares/archives/*.zip
+            "${ASSETS[@]}"

@@ -4,10 +4,10 @@
 URL rule: https://www.godox.com + base_url + "/" + firmware_url
 
 Outputs (under --out-dir, default: ./firmwares):
-  archives/<firmware_url>   original zip archives
-  bins/<archive-stem>/...   extracted .bin files
-  source_manifest.json      raw official manifest (pretty printed)
-  manifest.json             deterministic mirror manifest with sha256 sums
+  <device_id>/archives/*.zip   original zip archives
+  <device_id>/docs/*.pdf       official update-log PDFs
+  source_manifest.json         raw official manifest (pretty printed)
+  manifest.json                deterministic mirror manifest with sha256 sums and update logs
 
 Stdlib only. Python 3.8+.
 """
@@ -19,12 +19,12 @@ import concurrent.futures
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 import time
 import urllib.parse
 import urllib.request
-import zipfile
 from pathlib import Path
 from typing import Any
 
@@ -32,11 +32,30 @@ SITE = "https://www.godox.com"
 MANIFEST_URL = f"{SITE}/Downloads/G3_firmwares.json"
 USER_AGENT = "godox-firmware-mirror/1.0 (+https://github.com)"
 ZIP_MAGIC = (b"PK\x03\x04", b"PK\x05\x06", b"PK\x07\x08")
+PDF_MAGIC = b"%PDF"
 CHUNK = 1 << 20
 
 
 def log(msg: str) -> None:
     print(msg, flush=True)
+
+
+DEVICE_UNSAFE_RE = re.compile(r'[<>:"/\\|?*\x00-\x1f]')
+
+
+def safe_device(name: Any) -> str:
+    text = DEVICE_UNSAFE_RE.sub("_", str(name or "").strip())
+    return text if text not in ("", ".", "..") else "unknown"
+
+
+def pick_device(item: dict[str, Any], filename: str, known: list[str]) -> str:
+    device = safe_device(item.get("device_id"))
+    if device != "unknown":
+        return device
+    for candidate in sorted(known, key=len, reverse=True):
+        if filename.startswith(candidate):
+            return candidate
+    return "unknown"
 
 
 def sha256_file(path: Path) -> str:
@@ -140,23 +159,51 @@ def download_one(
     return False, f"FAIL  {name}: {last_error}", None
 
 
-def extract_one(name: str, archives_dir: Path, bins_dir: Path) -> list[str]:
-    """Extract one archive into bins/<archive-stem>/, reject path traversal."""
-    root = bins_dir / Path(name).stem
-    extracted: list[str] = []
-    with zipfile.ZipFile(archives_dir / name) as zf:
-        for info in zf.infolist():
-            rel = Path(info.filename.replace("\\", "/"))
-            if info.is_dir() or rel.is_absolute() or ".." in rel.parts:
-                continue
-            target = (root / rel).resolve()
-            if not str(target).startswith(str(root.resolve()) + os.sep):
-                continue
-            target.parent.mkdir(parents=True, exist_ok=True)
-            with zf.open(info) as src, target.open("wb") as dst:
-                shutil.copyfileobj(src, dst, CHUNK)
-            extracted.append(target.relative_to(bins_dir.parent).as_posix())
-    return sorted(extracted)
+def download_file(
+    name: str,
+    url: str,
+    dest_dir: Path,
+    retries: int,
+    timeout: int,
+    force: bool,
+    magic: bytes = PDF_MAGIC,
+) -> tuple[bool, str, str | None]:
+    """Download a non-zip file (PDF release notes) with magic-byte validation."""
+    dest = dest_dir / name
+    if dest.exists() and dest.stat().st_size > 0 and not force:
+        return True, f"skip  {name}", sha256_file(dest)
+    tmp = dest.with_name(dest.name + ".part")
+    last_error = "unknown error"
+    for attempt in range(1, retries + 1):
+        try:
+            req = urllib.request.Request(
+                url, headers={"User-Agent": USER_AGENT, "Accept": "application/pdf,*/*"}
+            )
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                if getattr(resp, "status", 200) >= 400:
+                    raise RuntimeError(f"HTTP {resp.status}")
+                expected = resp.headers.get("Content-Length")
+                received = 0
+                with tmp.open("wb") as fh:
+                    while True:
+                        chunk = resp.read(CHUNK)
+                        if not chunk:
+                            break
+                        fh.write(chunk)
+                        received += len(chunk)
+            if expected is not None and received != int(expected):
+                raise RuntimeError(f"size mismatch: {received} != {expected}")
+            with tmp.open("rb") as fh:
+                if fh.read(len(magic)) != magic:
+                    raise RuntimeError("response is not a PDF")
+            os.replace(tmp, dest)
+            return True, f"ok    {name} ({received} bytes)", sha256_file(dest)
+        except Exception as exc:  # noqa: BLE001
+            last_error = f"{type(exc).__name__}: {exc}"
+            tmp.unlink(missing_ok=True)
+            if attempt < retries:
+                time.sleep(min(2 * attempt, 6))
+    return False, f"FAIL  {name}: {last_error}", None
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -174,16 +221,13 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     parser.add_argument("--timeout", type=int, default=60, help="per-request seconds")
     parser.add_argument("--limit", type=int, help="only process the first N firmwares")
     parser.add_argument("--force", action="store_true", help="redownload existing files")
-    parser.add_argument("--no-extract", action="store_true", help="keep zips only")
+    parser.add_argument("--no-docs", action="store_true", help="skip update-log PDFs")
     return parser.parse_args(argv)
 
 
 def main(argv: list[str] | None = None) -> int:
     args = parse_args(argv)
     out_dir: Path = args.out_dir.resolve()
-    archives_dir = out_dir / "archives"
-    bins_dir = out_dir / "bins"
-    archives_dir.mkdir(parents=True, exist_ok=True)
 
     try:
         source = fetch_json(args.manifest_url, args.timeout)
@@ -211,8 +255,17 @@ def main(argv: list[str] | None = None) -> int:
         log("No firmware entries found.")
         return 1
 
+    known_devices = [
+        safe_device(item.get("device_id"))
+        for item in source["Firmwares"]
+        if isinstance(item, dict) and item.get("device_id")
+    ]
+    devices = {name: pick_device(items[name], name, known_devices) for name in names}
+    for name in names:
+        (out_dir / devices[name] / "archives").mkdir(parents=True, exist_ok=True)
+
     log(f"Manifest: {args.manifest_url}")
-    log(f"Firmwares: {total} -> {out_dir}")
+    log(f"Firmwares: {total} across {len(set(devices.values()))} devices -> {out_dir}")
     results: dict[str, tuple[bool, str, str | None]] = {}
     workers = max(1, args.workers)
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
@@ -221,7 +274,7 @@ def main(argv: list[str] | None = None) -> int:
                 download_one,
                 name,
                 build_url(args.site, source["base_url"], name),
-                archives_dir,
+                out_dir / devices[name] / "archives",
                 args.retries,
                 args.timeout,
                 args.force,
@@ -242,19 +295,59 @@ def main(argv: list[str] | None = None) -> int:
         log(f"\n{len(failed)} download(s) failed: {', '.join(failed)}")
         return 1
 
-    bins_by_name: dict[str, list[str]] = {}
-    if not args.no_extract:
-        bins_dir.mkdir(parents=True, exist_ok=True)
-        for name in names:
-            try:
-                bins_by_name[name] = extract_one(name, archives_dir, bins_dir)
-            except Exception as exc:  # noqa: BLE001
-                log(f"WARN  cannot extract {name}: {exc}")
+    # Update logs: embedded text in manifest + one PDF per device that uses it.
+    doc_devices: dict[str, list[str]] = {}
+    for name in names:
+        doc = str(items[name].get("update_contents_url", "") or "").strip()
+        if doc:
+            doc_devices.setdefault(doc, []).append(devices[name])
+    doc_owner = {doc: devs[0] for doc, devs in doc_devices.items()}
+    for doc, device in doc_owner.items():
+        (out_dir / device / "docs").mkdir(parents=True, exist_ok=True)
+
+    doc_results: dict[str, tuple[bool, str, str | None]] = {}
+    if doc_devices and not args.no_docs:
+        log(f"Update logs: {len(doc_devices)} PDF(s)")
+        with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = {
+                pool.submit(
+                    download_file,
+                    doc,
+                    build_url(args.site, source["base_url"], doc),
+                    out_dir / doc_owner[doc] / "docs",
+                    args.retries,
+                    args.timeout,
+                    args.force,
+                ): doc
+                for doc in doc_devices
+            }
+            for future in concurrent.futures.as_completed(futures):
+                doc = futures[future]
+                try:
+                    result = future.result()
+                except Exception as exc:  # noqa: BLE001
+                    result = (False, f"FAIL  {doc}: {exc}", None)
+                doc_results[doc] = result
+                log(result[1])
+        doc_failed = [doc for doc, result in doc_results.items() if not result[0]]
+        if doc_failed:
+            log(f"WARN  {len(doc_failed)} update-log PDF(s) failed: {', '.join(doc_failed)}")
+        for doc, devs in doc_devices.items():
+            if not doc_results.get(doc, (False,))[0]:
+                continue
+            src = out_dir / doc_owner[doc] / "docs" / doc
+            for device in devs[1:]:
+                dst_dir = out_dir / device / "docs"
+                dst_dir.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dst_dir / doc)
 
     entries: list[dict[str, Any]] = []
     for name in names:
         item = items[name]
-        archive = archives_dir / name
+        device = devices[name]
+        archive = out_dir / device / "archives" / name
+        doc = str(item.get("update_contents_url", "") or "").strip()
+        doc_ok = bool(not args.no_docs and doc in doc_results and doc_results[doc][0])
         entries.append(
             {
                 "device_id": item.get("device_id", ""),
@@ -263,9 +356,12 @@ def main(argv: list[str] | None = None) -> int:
                 "firmware_url": name,
                 "url": build_url(args.site, source["base_url"], name),
                 "archive": archive.relative_to(out_dir).as_posix(),
-                "bins": bins_by_name.get(name, []),
                 "sha256": results[name][2],
                 "size": archive.stat().st_size,
+                "update_contents": item.get("update_contents", {}),
+                "update_contents_url": str(item.get("update_contents_url", "") or ""),
+                "doc": f"{device}/docs/{doc}" if doc_ok else "",
+                "doc_sha256": doc_results[doc][2] if doc_ok else "",
             }
         )
     entries.sort(key=lambda entry: entry["firmware_url"])
@@ -280,6 +376,8 @@ def main(argv: list[str] | None = None) -> int:
         "source": args.manifest_url,
         "base_url": source["base_url"],
         "count": len(entries),
+        "docs_count": sum(1 for entry in entries if entry["doc"]),
+        "layout": "device",
         "content_sha256": hashlib.sha256(fingerprint_data).hexdigest(),
         "firmwares": entries,
     }
