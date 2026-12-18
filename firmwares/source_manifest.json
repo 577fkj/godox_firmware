@@ -167,18 +167,168 @@
         "language2": "X3 Transtmitter"
       },
       "device_id": "X3L",
-      "firmware_url": "X3L_V1.09_APP.zip",
-      "release_date": "2025/07/16",
+      "firmware_url": "X3L_V1.12_app.zip",
+      "release_date": "2026/11/09",
       "remark": {
         "language1": "X3L 无线发射器, 适用于徕卡相机",
         "language2": "X3L wireless control(Transimitter) for Leica Cameras"
       },
       "update_contents": {
-        "language1": "1、优化控制处理和相机连接。",
-        "language2": "1. Optimize control processing and camera connection."
+        "language1": "增加对 M11 相机的支持。",
+        "language2": "Added support for the M11 camera."
       },
       "update_contents_url": "X3L Firmware Instructions.pdf",
-      "version": "V1.09"
+      "version": "V1.12"
+    },
+    {
+      "category1": {
+        "id": "Control_System",
+        "language1": "遥控系统",
+        "language2": "Control System"
+      },
+      "category2": {
+        "id": "Wireless_Trigger",
+        "language1": "无线引闪器",
+        "language2": "Wireless Trigger"
+      },
+      "category3": {
+        "id": "X3Pro",
+        "language1": "X3Pro系列发射器",
+        "language2": "X3Pro Transtmitter"
+      },
+      "device_id": "X3ProC",
+      "firmware_url": "X3pro_C_v1.22_app.zip",
+      "release_date": "2026/08/13",
+      "remark": {
+        "language1": "X3ProC 无线发射器, 适用于佳能相机",
+        "language2": "X3ProC wireless control(Transimitter) for Canon Cameras"
+      },
+      "update_contents": {
+        "language1": "1.UI更新;\n2.增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-C 固件说明 X3pro-C Firmware Instructions20260813.pdf",
+      "version": "V1.22"
+    },
+    {
+      "category1": {
+        "id": "Control_System",
+        "language1": "遥控系统",
+        "language2": "Control System"
+      },
+      "category2": {
+        "id": "Wireless_Trigger",
+        "language1": "无线引闪器",
+        "language2": "Wireless Trigger"
+      },
+      "category3": {
+        "id": "X3Pro",
+        "language1": "X3Pro系列发射器",
+        "language2": "X3Pro Transtmitter"
+      },
+      "device_id": "X3ProN",
+      "firmware_url": "X3pro_N_v1.14_app.zip",
+      "release_date": "2026/08/13",
+      "remark": {
+        "language1": "X3ProN 无线发射器, 适用于尼康相机",
+        "language2": "X3ProN wireless control(Transimitter) for Nikon Cameras"
+      },
+      "update_contents": {
+        "language1": "1. UI 更新;\n2. 增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-N 固件说明 X3pro-N Firmware Instructions20260813.pdf",
+      "version": "V1.14"
+    },
+    {
+      "category1": {
+        "id": "Control_System",
+        "language1": "遥控系统",
+        "language2": "Control System"
+      },
+      "category2": {
+        "id": "Wireless_Trigger",
+        "language1": "无线引闪器",
+        "language2": "Wireless Trigger"
+      },
+      "category3": {
+        "id": "X3Pro",
+        "language1": "X3Pro系列发射器",
+        "language2": "X3Pro Transtmitter"
+      },
+      "device_id": "X3ProS",
+      "firmware_url": "X3pro_S_v1.11_app.zip",
+      "release_date": "2026/08/13",
+      "remark": {
+        "language1": "X3ProS 无线发射器, 适用于索尼相机",
+        "language2": "X3ProS wireless control(Transimitter) for Sony Cameras"
+      },
+      "update_contents": {
+        "language1": "1. UI 更新;\n2. 增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-S 固件说明 X3pro-S Firmware Instructions20260813.pdf",
+      "version": "V1.11"
+    },
+    {
+      "category1": {
+        "id": "Control_System",
+        "language1": "遥控系统",
+        "language2": "Control System"
+      },
+      "category2": {
+        "id": "Wireless_Trigger",
+        "language1": "无线引闪器",
+        "language2": "Wireless Trigger"
+      },
+      "category3": {
+        "id": "X3Pro",
+        "language1": "X3Pro系列发射器",
+        "language2": "X3Pro Transtmitter"
+      },
+      "device_id": "X3ProF",
+      "firmware_url": "X3pro_F_v1.08_app.zip",
+      "release_date": "2026/08/13",
+      "remark": {
+        "language1": "X3ProF 无线发射器, 适用于富士相机",
+        "language2": "X3ProF wireless control(Transimitter) for Fuji Cameras"
+      },
+      "update_contents": {
+        "language1": "1.UI更新;\n2.增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-F 固件说明 X3pro-F Firmware Instructions20260813.pdf",
+      "version": "V1.08"
+    },
+    {
+      "category1": {
+        "id": "Control_System",
+        "language1": "遥控系统",
+        "language2": "Control System"
+      },
+      "category2": {
+        "id": "Wireless_Trigger",
+        "language1": "无线引闪器",
+        "language2": "Wireless Trigger"
+      },
+      "category3": {
+        "id": "X3Pro",
+        "language1": "X3Pro系列发射器",
+        "language2": "X3Pro Transtmitter"
+      },
+      "device_id": "X3ProO",
+      "firmware_url": "X3pro_O_v1.08_app.zip",
+      "release_date": "2026/08/13",
+      "remark": {
+        "language1": "X3ProO 无线发射器, 适用于奥林巴斯/松下相机",
+        "language2": "X3ProO wireless control(Transimitter) for Olympus/Panasonic Cameras"
+      },
+      "update_contents": {
+        "language1": "1. UI 更新;\n2. 增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-O 固件说明 X3pro-O Firmware Instructions20260813.pdf",
+      "version": "V1.08"
     },
     {
       "category1": {
@@ -912,9 +1062,9 @@
         "language2": "Studio Packs"
       },
       "category3": {
-        "id": "Power_Packs",
-        "language1": "电箱",
-        "language2": "Power Packs"
+        "id": "",
+        "language1": "",
+        "language2": ""
       },
       "device_id": "P2400",
       "firmware_url": "P2400_GODOX_V2.7.zip",
@@ -950,7 +1100,7 @@
       "firmware_url": "AD100Pro_V1.2.zip",
       "release_date": "2022/08/16",
       "remark": {
-        "language1": "AD100 Pro 外拍灯",
+        "language1": "AD100Pro 外拍灯",
         "language2": "Pocket Flash AD100Pro"
       },
       "update_contents": {
@@ -980,7 +1130,7 @@
       "firmware_url": "AD200Pro_V1.6.zip",
       "release_date": "2024/05/22",
       "remark": {
-        "language1": "AD200 Pro 外拍灯",
+        "language1": "AD200Pro 外拍灯",
         "language2": "Pocket Flash AD200Pro"
       },
       "update_contents": {
@@ -1010,7 +1160,7 @@
       "firmware_url": "AD200Pro_A_V1.6(for Version A).zip",
       "release_date": "2024/05/22",
       "remark": {
-        "language1": "AD200 Pro 外拍灯，有version A 贴纸。",
+        "language1": "AD200Pro 外拍灯，有version A 贴纸。",
         "language2": "Pocket Flash AD200Pro with sticker \"Version A\"."
       },
       "update_contents": {
@@ -1037,18 +1187,18 @@
         "language2": ""
       },
       "device_id": "AD200ProII",
-      "firmware_url": "AD200ProII_V1.03.zip",
-      "release_date": "2024/09/27",
+      "firmware_url": "AD200ProII_V1.05.zip",
+      "release_date": "2025/03/11",
       "remark": {
         "language1": "AD200ProII 外拍灯",
         "language2": "Pocket Flash AD200ProII"
       },
       "update_contents": {
-        "language1": "1、增加433MHz引闪器功能。",
-        "language2": "1. Added 433 MHz triggering functionality."
+        "language1": "1. 增加外接 USB433模块(FR433)对 FT-16发射器的兼容。\n2. 修复使用 FT433N 发射器配合 FR433 模块在通道 CH1进行高速同步引闪时异常的问题。",
+        "language2": "1. Increased compatibility of external USB433 modules (FR433) with FT-16 transmitters.\n2. Fixed an exception when using FT433N transmitter with FR433 module for high-speed synchronous flashing on channel CH1."
       },
-      "update_contents_url": "AD200ProII_V1.03.pdf",
-      "version": "V1.03"
+      "update_contents_url": "AD200ProII Firmware Instructions.pdf",
+      "version": "V1.05"
     },
     {
       "category1": {
@@ -1067,18 +1217,48 @@
         "language2": ""
       },
       "device_id": "AD300Pro",
-      "firmware_url": "AD300Pro_V1.2.zip",
-      "release_date": "2022/08/16",
+      "firmware_url": "AD300Pro_V1.30.zip",
+      "release_date": "2024/02/28",
       "remark": {
-        "language1": "AD300 Pro 外拍灯",
+        "language1": "AD300Pro 外拍灯",
         "language2": "Outdoor Flash AD300Pro"
       },
       "update_contents": {
-        "language1": "1、增加对徕卡引闪器的兼容。",
-        "language2": "1. To add compatibility with Flash Trigger for Leica."
+        "language1": "兼容新批次闪光灯管",
+        "language2": "Compatible with new batch flash tubes."
       },
-      "update_contents_url": "AD300Pro_V1.2.pdf",
-      "version": "V1.2"
+      "update_contents_url": "AD300Pro_Firmware_Instructions.pdf",
+      "version": "V1.30"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Outdoor_Flashes",
+        "language1": "外拍灯系列",
+        "language2": "Outdoor Flashes"
+      },
+      "category3": {
+        "id": "",
+        "language1": "",
+        "language2": ""
+      },
+      "device_id": "AD300ProII",
+      "firmware_url": "AD300ProII_V1.05.zip",
+      "release_date": "2025/12/22",
+      "remark": {
+        "language1": "AD300ProII 外拍灯",
+        "language2": "Outdoor Flash AD300ProII"
+      },
+      "update_contents": {
+        "language1": "1、调整蒙版功能（周期次数增加到 8 次，可多次引闪）\n2、修复色温模式时，个别引闪器引闪档位会偏移的问题。\n3、修复无线关闭组别时，快调节减档位会显示乱码的问题。",
+        "language2": "1. Adjusted the Mask function (cycle count increased to 8, allowing multiple flash)\n2. Fixed an issue when the trigger power level could shift in Color Temperature mode with certain transmitters.\n3. Fixed garbled display when decreasing power levels using quick adjustment after disabling wireless groups."
+      },
+      "update_contents_url": "AD300ProII_Firmware_Instructions.pdf",
+      "version": "V1.05"
     },
     {
       "category1": {
@@ -1097,18 +1277,48 @@
         "language2": ""
       },
       "device_id": "AD400Pro",
-      "firmware_url": "AD400Pro_V1.4.zip",
-      "release_date": "2023/08/11",
+      "firmware_url": "AD400Pro_V1.50.zip",
+      "release_date": "2024/02/28",
       "remark": {
-        "language1": "AD400 Pro 外拍灯",
+        "language1": "AD400Pro 外拍灯",
         "language2": "WITSTRO All-in-One Outdoor Flash AD400Pro"
       },
       "update_contents": {
-        "language1": "1、菜单增加GROUP选项，拓展组别最大至16组。",
-        "language2": "1. To add GROUP to the menu, with Controllable Receiver Groups increased to 16."
+        "language1": "兼容新批次闪光灯管",
+        "language2": "Compatible with new batch flash tubes."
       },
-      "update_contents_url": "AD400Pro_V1.4.pdf",
-      "version": "V1.4"
+      "update_contents_url": "AD400Pro_Firmware_Instructions.pdf",
+      "version": "V1.50"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Outdoor_Flashes",
+        "language1": "外拍灯系列",
+        "language2": "Outdoor Flashes"
+      },
+      "category3": {
+        "id": "",
+        "language1": "",
+        "language2": ""
+      },
+      "device_id": "AD400ProII",
+      "firmware_url": "AD400ProII_V1.21.zip",
+      "release_date": "2026/04/28",
+      "remark": {
+        "language1": "AD400ProII 外拍灯",
+        "language2": "WITSTRO All-in-One Outdoor Flash AD400ProII"
+      },
+      "update_contents": {
+        "language1": "修复使用蒙版时出现的高速异常问题",
+        "language2": "Fixed a high-speed anomaly issue when using Mask function."
+      },
+      "update_contents_url": "AD400ProII固件说明 AD400ProII Firmware Instructions.pdf",
+      "version": "V1.21"
     },
     {
       "category1": {
@@ -1127,18 +1337,48 @@
         "language2": ""
       },
       "device_id": "AD600ProII",
-      "firmware_url": "AD600ProII_V1.07.zip",
-      "release_date": "2024/10/21",
+      "firmware_url": "AD600ProII_V1.13.zip",
+      "release_date": "2026/09/15",
       "remark": {
-        "language1": "AD600 ProII 外拍灯",
+        "language1": "AD600ProII 外拍灯",
         "language2": "WITSTRO All-in-One Outdoor Flash AD600ProII"
       },
       "update_contents": {
-        "language1": "1、增加433MHz引闪器功能。\n2、修复连接灯头延长线后风扇一直开启的问题。 ",
-        "language2": "1. Added 433 MHz triggering functionality.\n2. Fixed the issue where the fan remained on after connecting the head extension cable."
+        "language1": "1.优化高速同步效果，更新蒙版功能",
+        "language2": "1. Optimized high-speed sync performance and updated the Mask function."
       },
-      "update_contents_url": "AD600ProII_V1.07.pdf",
-      "version": "V1.07"
+      "update_contents_url": "AD600ProII固件说明 AD600ProII Firmware Instructions.pdf",
+      "version": "V1.13"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Outdoor_Flashes",
+        "language1": "外拍灯系列",
+        "language2": "Outdoor Flashes"
+      },
+      "category3": {
+        "id": "",
+        "language1": "",
+        "language2": ""
+      },
+      "device_id": "AD600BMII",
+      "firmware_url": "AD600BMII_V1.06.zip",
+      "release_date": "2026/11/07",
+      "remark": {
+        "language1": "AD600BMII 外拍灯",
+        "language2": "WITSTRO All-in-One Outdoor Flash AD600BMII"
+      },
+      "update_contents": {
+        "language1": "1.调整蒙版功能",
+        "language2": "1. Adjusted the Mask function"
+      },
+      "update_contents_url": "AD600BMII固件说明 AD600BMII Firmware Instructions.pdf",
+      "version": "V1.06"
     },
     {
       "category1": {
@@ -1392,6 +1632,156 @@
         "language2": "Camera Flashes"
       },
       "category3": {
+        "id": "V1Pro",
+        "language1": "V1Pro 系列TTL锂电机顶闪光灯",
+        "language2": "V1Pro series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1ProC",
+      "firmware_url": "V1ProC_V1.2.zip",
+      "release_date": "2025/07/08",
+      "remark": {
+        "language1": "V1ProC 机顶灯, 适用于佳能相机",
+        "language2": "V1ProC Camera Flash for Canon Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "version": "V1.2"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1Pro",
+        "language1": "V1Pro 系列TTL锂电机顶闪光灯",
+        "language2": "V1Pro series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1ProN",
+      "firmware_url": "V1ProN_V1.2.zip",
+      "release_date": "2025/07/08",
+      "remark": {
+        "language1": "V1ProN 机顶灯, 适用于尼康相机",
+        "language2": "V1ProN Camera Flash for Nikon Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "version": "V1.2"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1Pro",
+        "language1": "V1Pro 系列TTL锂电机顶闪光灯",
+        "language2": "V1Pro series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1ProS",
+      "firmware_url": "V1ProS_V1.2.zip",
+      "release_date": "2025/07/08",
+      "remark": {
+        "language1": "V1ProS 机顶灯, 适用于索尼相机",
+        "language2": "V1ProS Camera Flash for Sony Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "version": "V1.2"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1Pro",
+        "language1": "V1Pro 系列TTL锂电机顶闪光灯",
+        "language2": "V1Pro series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1ProF",
+      "firmware_url": "V1ProF_V1.1.zip",
+      "release_date": "2025/07/08",
+      "remark": {
+        "language1": "V1ProF 机顶灯, 适用于富士相机",
+        "language2": "V1ProF Camera Flash for Fuji Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "version": "V1.1"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1Pro",
+        "language1": "V1Pro 系列TTL锂电机顶闪光灯",
+        "language2": "V1Pro series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1ProO",
+      "firmware_url": "V1ProO_V1.1.zip",
+      "release_date": "2025/07/08",
+      "remark": {
+        "language1": "V1ProO 机顶灯, 适用于奥林巴斯/松下相机",
+        "language2": "V1ProO Camera Flash for Olympus/Panasonic Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "version": "V1.1"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
         "id": "V860III",
         "language1": "V860III 系列TTL锂电机顶闪光灯",
         "language2": "V860III series TTL Li-ion Camera Flash"
@@ -1529,6 +1919,36 @@
       },
       "update_contents_url": "V860IIIO_V1.1.pdf",
       "version": "V1.1"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "TT350",
+        "language1": "TT350 系列TTL锂电机顶闪光灯",
+        "language2": "TT350 series TTL Li-ion Camera Flash"
+      },
+      "device_id": "TT350P",
+      "firmware_url": "TT350P_V1.2.zip",
+      "release_date": "2019/06/05",
+      "remark": {
+        "language1": "TT350P 机顶灯, 适用于宾得相机",
+        "language2": "TT350P Camera Flash for Pentax Cameras"
+      },
+      "update_contents": {
+        "language1": "1、解决在无线 TTL 模式下，XPro 按 TEST 按键有时无法引闪的问题。",
+        "language2": "1. To solve the problem that sometimes XPro cannot trigger by pressing its TEST button in wireless TTL mode."
+      },
+      "update_contents_url": "TT350P_V1.2_20190606.pdf",
+      "version": "V1.2"
     },
     {
       "category1": {
@@ -1846,6 +2266,36 @@
         "language1": "V1mid 系列TTL锂电机顶闪光灯",
         "language2": "V1mid series TTL Li-ion Camera Flash"
       },
+      "device_id": "V1midC",
+      "firmware_url": "V1midC_V1.00.zip",
+      "release_date": "2026/12/17",
+      "remark": {
+        "language1": "V1midC 机顶灯, 适用于佳能相机",
+        "language2": "V1midC Camera Flash for Canon Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midC Firmware Instructions.pdf",
+      "version": "V1.00"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1mid",
+        "language1": "V1mid 系列TTL锂电机顶闪光灯",
+        "language2": "V1mid series TTL Li-ion Camera Flash"
+      },
       "device_id": "V1midN",
       "firmware_url": "V1midN_V1.01.zip",
       "release_date": "2026/4/10",
@@ -1859,6 +2309,96 @@
       },
       "update_contents_url": "V1midN Firmware Instructions.pdf",
       "version": "V1.01"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1mid",
+        "language1": "V1mid 系列TTL锂电机顶闪光灯",
+        "language2": "V1mid series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1midS",
+      "firmware_url": "V1midS_V1.00.zip",
+      "release_date": "2026/12/17",
+      "remark": {
+        "language1": "V1midS 机顶灯, 适用于索尼相机",
+        "language2": "V1midS Camera Flash for Sony Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midS Firmware Instructions.pdf",
+      "version": "V1.00"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1mid",
+        "language1": "V1mid 系列TTL锂电机顶闪光灯",
+        "language2": "V1mid series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1midF",
+      "firmware_url": "V1midF_V1.00.zip",
+      "release_date": "2026/12/17",
+      "remark": {
+        "language1": "V1midF 机顶灯, 适用于富士相机",
+        "language2": "V1midF Camera Flash for Fuji Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midF Firmware Instructions.pdf",
+      "version": "V1.00"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "V1mid",
+        "language1": "V1mid 系列TTL锂电机顶闪光灯",
+        "language2": "V1mid series TTL Li-ion Camera Flash"
+      },
+      "device_id": "V1midO",
+      "firmware_url": "V1midO_V1.00.zip",
+      "release_date": "2026/12/17",
+      "remark": {
+        "language1": "V1midO 机顶灯, 适用于奥林巴斯/松下相机",
+        "language2": "V1midO Camera Flash for Olympus/Panasonic Cameras"
+      },
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midO Firmware Instructions.pdf",
+      "version": "V1.00"
     },
     {
       "category1": {
@@ -2099,6 +2639,36 @@
       },
       "update_contents_url": "iT32 Firmware Instructions.pdf",
       "version": "V1.18"
+    },
+    {
+      "category1": {
+        "id": "FLASH",
+        "language1": "闪光系统",
+        "language2": "Flash System"
+      },
+      "category2": {
+        "id": "Camera_Flashes",
+        "language1": "机顶闪光灯",
+        "language2": "Camera Flashes"
+      },
+      "category3": {
+        "id": "iT32R",
+        "language1": "iT32R 系列TTL锂电机顶闪光灯",
+        "language2": "iT32R series TTL Li-ion Camera Flash"
+      },
+      "device_id": "iT32R",
+      "firmware_url": "iT32R_V1.02.zip",
+      "release_date": "2026/12/17",
+      "remark": {
+        "language1": "iT32R 机顶灯，需要配合X5使用。",
+        "language2": "iT32R Camera Flash,requires X5 for operation."
+      },
+      "update_contents": {
+        "language1": "优化造型灯在1档亮度时会闪烁的问题。",
+        "language2": "Optimize the issue that the modeling light flickers at brightness level 1."
+      },
+      "update_contents_url": "iT32R Firmware Instructions.pdf",
+      "version": "V1.02"
     }
   ],
   "base_url": "/Downloads/G3_V2.0_bins"

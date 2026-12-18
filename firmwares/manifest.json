@@ -1,8 +1,8 @@
 {
   "base_url": "/Downloads/G3_V2.0_bins",
-  "content_sha256": "cfcc8d29d7b230872b42ed62f152a7e4aa0efd81945bc0602a6ab7377eaa4214",
-  "count": 70,
-  "docs_count": 70,
+  "content_sha256": "db4407f64642675bedf893d14bc569bebb5d402fddbd10a137f0e3a60d26da25",
+  "count": 89,
+  "docs_count": 89,
   "firmwares": [
     {
       "archive": "AD100Pro/archives/AD100Pro_V1.2.zip",
@@ -39,21 +39,21 @@
       "version": "V1.2"
     },
     {
-      "archive": "AD200ProII/archives/AD200ProII_V1.03.zip",
+      "archive": "AD200ProII/archives/AD200ProII_V1.05.zip",
       "device_id": "AD200ProII",
-      "doc": "AD200ProII/docs/AD200ProII_V1.03.pdf",
-      "doc_sha256": "0ca6e1f2c1f45995cad70eb005ea63b3a07ac30939a8d3163d408ff0c82a1cfa",
-      "firmware_url": "AD200ProII_V1.03.zip",
-      "release_date": "2024/09/27",
-      "sha256": "be68256779ac34ca3a2610b0452ff0d030376cc1bbb993456c42445ea7b7b76a",
-      "size": 188201,
+      "doc": "AD200ProII/docs/AD200ProII Firmware Instructions.pdf",
+      "doc_sha256": "90a546383b4fe18c76a4804b1afc3502bdd2302936d724cc9147660087ab5a13",
+      "firmware_url": "AD200ProII_V1.05.zip",
+      "release_date": "2025/03/11",
+      "sha256": "ad5ebe381e50c8352bec7f05d587c772f453e209eaf60d230a5250d5add693b5",
+      "size": 194553,
       "update_contents": {
-        "language1": "1、增加433MHz引闪器功能。",
-        "language2": "1. Added 433 MHz triggering functionality."
+        "language1": "1. 增加外接 USB433模块(FR433)对 FT-16发射器的兼容。\n2. 修复使用 FT433N 发射器配合 FR433 模块在通道 CH1进行高速同步引闪时异常的问题。",
+        "language2": "1. Increased compatibility of external USB433 modules (FR433) with FT-16 transmitters.\n2. Fixed an exception when using FT433N transmitter with FR433 module for high-speed synchronous flashing on channel CH1."
       },
-      "update_contents_url": "AD200ProII_V1.03.pdf",
-      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD200ProII_V1.03.zip",
-      "version": "V1.03"
+      "update_contents_url": "AD200ProII Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD200ProII_V1.05.zip",
+      "version": "V1.05"
     },
     {
       "archive": "AD200Pro_A/archives/AD200Pro_A_V1.6(for Version A).zip",
@@ -90,55 +90,106 @@
       "version": "V1.6"
     },
     {
-      "archive": "AD300Pro/archives/AD300Pro_V1.2.zip",
+      "archive": "AD300ProII/archives/AD300ProII_V1.05.zip",
+      "device_id": "AD300ProII",
+      "doc": "AD300ProII/docs/AD300ProII_Firmware_Instructions.pdf",
+      "doc_sha256": "a6db0cf37c8d0c9c83722595c304a08d6bb15ed65edcf7676143a7de621642f2",
+      "firmware_url": "AD300ProII_V1.05.zip",
+      "release_date": "2025/12/22",
+      "sha256": "5c506e88de2158286779f772b9fc20ec3a7554a1329668906eba7f23c2f3a2d2",
+      "size": 197873,
+      "update_contents": {
+        "language1": "1、调整蒙版功能（周期次数增加到 8 次，可多次引闪）\n2、修复色温模式时，个别引闪器引闪档位会偏移的问题。\n3、修复无线关闭组别时，快调节减档位会显示乱码的问题。",
+        "language2": "1. Adjusted the Mask function (cycle count increased to 8, allowing multiple flash)\n2. Fixed an issue when the trigger power level could shift in Color Temperature mode with certain transmitters.\n3. Fixed garbled display when decreasing power levels using quick adjustment after disabling wireless groups."
+      },
+      "update_contents_url": "AD300ProII_Firmware_Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD300ProII_V1.05.zip",
+      "version": "V1.05"
+    },
+    {
+      "archive": "AD300Pro/archives/AD300Pro_V1.30.zip",
       "device_id": "AD300Pro",
-      "doc": "AD300Pro/docs/AD300Pro_V1.2.pdf",
-      "doc_sha256": "531d8392c70fd37549030097805c96b27673f723093db0d0b5855be984c86cfb",
-      "firmware_url": "AD300Pro_V1.2.zip",
-      "release_date": "2022/08/16",
-      "sha256": "49c77472c0beb9eaba9bcf37d4b59da92b869547e1131f606a2cadb5676e207d",
-      "size": 26458,
+      "doc": "AD300Pro/docs/AD300Pro_Firmware_Instructions.pdf",
+      "doc_sha256": "8bd4bd00af2ba1dfadb652417b9c5c3d6deebaff8a495e9eba0d2bf7d33b878f",
+      "firmware_url": "AD300Pro_V1.30.zip",
+      "release_date": "2024/02/28",
+      "sha256": "da623a974c17ec777ed1a3a749c8706385d2b81c6b79c91fd16f69b12b2657d6",
+      "size": 28163,
       "update_contents": {
-        "language1": "1、增加对徕卡引闪器的兼容。",
-        "language2": "1. To add compatibility with Flash Trigger for Leica."
+        "language1": "兼容新批次闪光灯管",
+        "language2": "Compatible with new batch flash tubes."
       },
-      "update_contents_url": "AD300Pro_V1.2.pdf",
-      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD300Pro_V1.2.zip",
-      "version": "V1.2"
+      "update_contents_url": "AD300Pro_Firmware_Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD300Pro_V1.30.zip",
+      "version": "V1.30"
     },
     {
-      "archive": "AD400Pro/archives/AD400Pro_V1.4.zip",
+      "archive": "AD400ProII/archives/AD400ProII_V1.21.zip",
+      "device_id": "AD400ProII",
+      "doc": "AD400ProII/docs/AD400ProII固件说明 AD400ProII Firmware Instructions.pdf",
+      "doc_sha256": "e5cf3f54000e95b152ac9ce92c48a0e545d6e6f7011650e571b140e96eb0f515",
+      "firmware_url": "AD400ProII_V1.21.zip",
+      "release_date": "2026/04/28",
+      "sha256": "f9afc14bd8b502e68ec13fbff7a542d148dd279c3f376ff99d6e1c227c4f7435",
+      "size": 206548,
+      "update_contents": {
+        "language1": "修复使用蒙版时出现的高速异常问题",
+        "language2": "Fixed a high-speed anomaly issue when using Mask function."
+      },
+      "update_contents_url": "AD400ProII固件说明 AD400ProII Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD400ProII_V1.21.zip",
+      "version": "V1.21"
+    },
+    {
+      "archive": "AD400Pro/archives/AD400Pro_V1.50.zip",
       "device_id": "AD400Pro",
-      "doc": "AD400Pro/docs/AD400Pro_V1.4.pdf",
-      "doc_sha256": "d3fd04be964baefac16af2db6151d5f159a6bc5980066b3346875d5ccb671893",
-      "firmware_url": "AD400Pro_V1.4.zip",
-      "release_date": "2023/08/11",
-      "sha256": "8aeadc02430572bc522acb787da0b6ac1a119dccafd0cf9fcf01cdc7f78d7b19",
-      "size": 36473,
+      "doc": "AD400Pro/docs/AD400Pro_Firmware_Instructions.pdf",
+      "doc_sha256": "e51bf8aa0eab9bdc95a25fe826eaee6370507b35afee3f24e16b99ce0351cfa2",
+      "firmware_url": "AD400Pro_V1.50.zip",
+      "release_date": "2024/02/28",
+      "sha256": "93f56c1caba5fbf134c3958a32d5c5e2e0c7a20b9ecc003c6e6129053bae67ba",
+      "size": 38837,
       "update_contents": {
-        "language1": "1、菜单增加GROUP选项，拓展组别最大至16组。",
-        "language2": "1. To add GROUP to the menu, with Controllable Receiver Groups increased to 16."
+        "language1": "兼容新批次闪光灯管",
+        "language2": "Compatible with new batch flash tubes."
       },
-      "update_contents_url": "AD400Pro_V1.4.pdf",
-      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD400Pro_V1.4.zip",
-      "version": "V1.4"
+      "update_contents_url": "AD400Pro_Firmware_Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD400Pro_V1.50.zip",
+      "version": "V1.50"
     },
     {
-      "archive": "AD600ProII/archives/AD600ProII_V1.07.zip",
-      "device_id": "AD600ProII",
-      "doc": "AD600ProII/docs/AD600ProII_V1.07.pdf",
-      "doc_sha256": "5e492866f7c5dbf2a385faf668f93e8466b3cfe232fcc36ac9fe6068307a8e22",
-      "firmware_url": "AD600ProII_V1.07.zip",
-      "release_date": "2024/10/21",
-      "sha256": "ed6b16d1909d41269fb601754c0927234b5ae66378576b5e02691a6fffbd7eab",
-      "size": 188614,
+      "archive": "AD600BMII/archives/AD600BMII_V1.06.zip",
+      "device_id": "AD600BMII",
+      "doc": "AD600BMII/docs/AD600BMII固件说明 AD600BMII Firmware Instructions.pdf",
+      "doc_sha256": "0e901050fb1cf1fbbf9449351499e6c06bab36dd638cbab891620c7ba309cb84",
+      "firmware_url": "AD600BMII_V1.06.zip",
+      "release_date": "2026/11/07",
+      "sha256": "625eadd24a65744af8c619aed43175d11a9701138350c3d98b7289868fa88009",
+      "size": 196882,
       "update_contents": {
-        "language1": "1、增加433MHz引闪器功能。\n2、修复连接灯头延长线后风扇一直开启的问题。 ",
-        "language2": "1. Added 433 MHz triggering functionality.\n2. Fixed the issue where the fan remained on after connecting the head extension cable."
+        "language1": "1.调整蒙版功能",
+        "language2": "1. Adjusted the Mask function"
       },
-      "update_contents_url": "AD600ProII_V1.07.pdf",
-      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD600ProII_V1.07.zip",
-      "version": "V1.07"
+      "update_contents_url": "AD600BMII固件说明 AD600BMII Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD600BMII_V1.06.zip",
+      "version": "V1.06"
+    },
+    {
+      "archive": "AD600ProII/archives/AD600ProII_V1.13.zip",
+      "device_id": "AD600ProII",
+      "doc": "AD600ProII/docs/AD600ProII固件说明 AD600ProII Firmware Instructions.pdf",
+      "doc_sha256": "72f6bde13ca8cff4078331c58007613dbc5c94dcefdaf96abc6c25aeb89bf5b2",
+      "firmware_url": "AD600ProII_V1.13.zip",
+      "release_date": "2026/09/15",
+      "sha256": "63030aa7f41c42d60889c4062f472084ebe827a923d62cc5954000c223dd4923",
+      "size": 203092,
+      "update_contents": {
+        "language1": "1.优化高速同步效果，更新蒙版功能",
+        "language2": "1. Optimized high-speed sync performance and updated the Mask function."
+      },
+      "update_contents_url": "AD600ProII固件说明 AD600ProII Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/AD600ProII_V1.13.zip",
+      "version": "V1.13"
     },
     {
       "archive": "Lux_Master/archives/Lux_Master_V1.02.zip",
@@ -173,6 +224,23 @@
       "update_contents_url": "P2400 Firmware Instructions V2.7.pdf",
       "url": "https://www.godox.com/Downloads/G3_V2.0_bins/P2400_GODOX_V2.7.zip",
       "version": "V2.7"
+    },
+    {
+      "archive": "TT350P/archives/TT350P_V1.2.zip",
+      "device_id": "TT350P",
+      "doc": "TT350P/docs/TT350P_V1.2_20190606.pdf",
+      "doc_sha256": "03a92a510b288b77d096aee9e26ae64d2088b70aa5d00d7f614fbe948a7b8ec2",
+      "firmware_url": "TT350P_V1.2.zip",
+      "release_date": "2019/06/05",
+      "sha256": "230f8f68b852dd14eb26c5cf5565a5bb146d03a6da71faca221844571aa54ce1",
+      "size": 31987,
+      "update_contents": {
+        "language1": "1、解决在无线 TTL 模式下，XPro 按 TEST 按键有时无法引闪的问题。",
+        "language2": "1. To solve the problem that sometimes XPro cannot trigger by pressing its TEST button in wireless TTL mode."
+      },
+      "update_contents_url": "TT350P_V1.2_20190606.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/TT350P_V1.2.zip",
+      "version": "V1.2"
     },
     {
       "archive": "V100C/archives/V100C_V1.11.zip",
@@ -345,6 +413,91 @@
       "version": "V1.2"
     },
     {
+      "archive": "V1ProC/archives/V1ProC_V1.2.zip",
+      "device_id": "V1ProC",
+      "doc": "V1ProC/docs/V1Pro固件说明 Firmware Instructions.pdf",
+      "doc_sha256": "78f1024903407db2d62690844aafe1426ae979ed6d60a65db4182afe6c280f0f",
+      "firmware_url": "V1ProC_V1.2.zip",
+      "release_date": "2025/07/08",
+      "sha256": "52fcae6f03e5d6d32344f18e3425e58b703a00481dcd259740678476a01ab01f",
+      "size": 57245,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1ProC_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
+      "archive": "V1ProF/archives/V1ProF_V1.1.zip",
+      "device_id": "V1ProF",
+      "doc": "V1ProF/docs/V1Pro固件说明 Firmware Instructions.pdf",
+      "doc_sha256": "78f1024903407db2d62690844aafe1426ae979ed6d60a65db4182afe6c280f0f",
+      "firmware_url": "V1ProF_V1.1.zip",
+      "release_date": "2025/07/08",
+      "sha256": "7b7c40f658489b23002593fcd4c63b6f3ecd2bde04ed5fddf2a0b413ee1a3c5c",
+      "size": 52394,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1ProF_V1.1.zip",
+      "version": "V1.1"
+    },
+    {
+      "archive": "V1ProN/archives/V1ProN_V1.2.zip",
+      "device_id": "V1ProN",
+      "doc": "V1ProN/docs/V1Pro固件说明 Firmware Instructions.pdf",
+      "doc_sha256": "78f1024903407db2d62690844aafe1426ae979ed6d60a65db4182afe6c280f0f",
+      "firmware_url": "V1ProN_V1.2.zip",
+      "release_date": "2025/07/08",
+      "sha256": "5d48ea05dba4274a591ff03db9ef58efa80da4e78a0cf819c94ea1892cfd5553",
+      "size": 51216,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1ProN_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
+      "archive": "V1ProO/archives/V1ProO_V1.1.zip",
+      "device_id": "V1ProO",
+      "doc": "V1ProO/docs/V1Pro固件说明 Firmware Instructions.pdf",
+      "doc_sha256": "78f1024903407db2d62690844aafe1426ae979ed6d60a65db4182afe6c280f0f",
+      "firmware_url": "V1ProO_V1.1.zip",
+      "release_date": "2025/07/08",
+      "sha256": "eac572a9eee1cb3b196658c1aca18d1664cdb377e60522187e70ef7c9bb3f76e",
+      "size": 49768,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1ProO_V1.1.zip",
+      "version": "V1.1"
+    },
+    {
+      "archive": "V1ProS/archives/V1ProS_V1.2.zip",
+      "device_id": "V1ProS",
+      "doc": "V1ProS/docs/V1Pro固件说明 Firmware Instructions.pdf",
+      "doc_sha256": "78f1024903407db2d62690844aafe1426ae979ed6d60a65db4182afe6c280f0f",
+      "firmware_url": "V1ProS_V1.2.zip",
+      "release_date": "2025/07/08",
+      "sha256": "11034a85b9e13d5238a0db763d4af00992ff644beb6252a57676bd63adc67e0e",
+      "size": 51678,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1Pro固件说明 Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1ProS_V1.2.zip",
+      "version": "V1.2"
+    },
+    {
       "archive": "V1S/archives/V1S_V1.8.zip",
       "device_id": "V1S",
       "doc": "V1S/docs/V1S_V1.8.pdf",
@@ -362,6 +515,40 @@
       "version": "V1.8"
     },
     {
+      "archive": "V1midC/archives/V1midC_V1.00.zip",
+      "device_id": "V1midC",
+      "doc": "V1midC/docs/V1midC Firmware Instructions.pdf",
+      "doc_sha256": "e0e792c4b3f1817a3b557d0da14c364ca31958b56f4661ebb3aad28babe213d5",
+      "firmware_url": "V1midC_V1.00.zip",
+      "release_date": "2026/12/17",
+      "sha256": "49ffe3e086a2365936122e77516c2cc8cfe790170ddff2a3c33d6b0cefbef408",
+      "size": 287298,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midC Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1midC_V1.00.zip",
+      "version": "V1.00"
+    },
+    {
+      "archive": "V1midF/archives/V1midF_V1.00.zip",
+      "device_id": "V1midF",
+      "doc": "V1midF/docs/V1midF Firmware Instructions.pdf",
+      "doc_sha256": "4f234b1f0237d3c2f62f31b45d9dbef1eabb3e4052a0a099393d4d11dccfee66",
+      "firmware_url": "V1midF_V1.00.zip",
+      "release_date": "2026/12/17",
+      "sha256": "bd5c7d48bc40fc2ca611c593ed1ea72317efdb386ea396baa832cfd01b08e7a4",
+      "size": 283912,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midF Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1midF_V1.00.zip",
+      "version": "V1.00"
+    },
+    {
       "archive": "V1midN/archives/V1midN_V1.01.zip",
       "device_id": "V1midN",
       "doc": "V1midN/docs/V1midN Firmware Instructions.pdf",
@@ -377,6 +564,40 @@
       "update_contents_url": "V1midN Firmware Instructions.pdf",
       "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1midN_V1.01.zip",
       "version": "V1.01"
+    },
+    {
+      "archive": "V1midO/archives/V1midO_V1.00.zip",
+      "device_id": "V1midO",
+      "doc": "V1midO/docs/V1midO Firmware Instructions.pdf",
+      "doc_sha256": "3e8754be3abac94ea061c921687b983b524db23a34d830335c670e27a8d039e0",
+      "firmware_url": "V1midO_V1.00.zip",
+      "release_date": "2026/12/17",
+      "sha256": "f22a43a74a149396cc1c205e70e483cc518b3e49fa2f4c6b76ed1d0a101bde83",
+      "size": 281386,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midO Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1midO_V1.00.zip",
+      "version": "V1.00"
+    },
+    {
+      "archive": "V1midS/archives/V1midS_V1.00.zip",
+      "device_id": "V1midS",
+      "doc": "V1midS/docs/V1midS Firmware Instructions.pdf",
+      "doc_sha256": "bb4f9e954a4917721eaf3c4698ccb013f86748b6ad84c6342f01c406a5a42c71",
+      "firmware_url": "V1midS_V1.00.zip",
+      "release_date": "2026/12/17",
+      "sha256": "36772f4749ac63f91ced92fbb7d12917d044c785c554ee389e0c87990170f163",
+      "size": 290499,
+      "update_contents": {
+        "language1": "初始量产版本",
+        "language2": "First Production version"
+      },
+      "update_contents_url": "V1midS Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/V1midS_V1.00.zip",
+      "version": "V1.00"
     },
     {
       "archive": "V480C/archives/V480C_V1.03.zip",
@@ -838,21 +1059,21 @@
       "version": "V1.19"
     },
     {
-      "archive": "X3L/archives/X3L_V1.09_APP.zip",
+      "archive": "X3L/archives/X3L_V1.12_app.zip",
       "device_id": "X3L",
       "doc": "X3L/docs/X3L Firmware Instructions.pdf",
       "doc_sha256": "11547858254eec715e5b8d7171279f4d68fbda30d9102e440e807008dbe1d6d3",
-      "firmware_url": "X3L_V1.09_APP.zip",
-      "release_date": "2025/07/16",
-      "sha256": "ed1fe020a2a27b3508e11c19daf89be18ad5c006c30dfee69cf5c1412392dc8e",
-      "size": 295096,
+      "firmware_url": "X3L_V1.12_app.zip",
+      "release_date": "2026/11/09",
+      "sha256": "361f12baa7aef54d7b2c7877a6ae1dd953c2650f4d3c41cf8904e8831d38359b",
+      "size": 298275,
       "update_contents": {
-        "language1": "1、优化控制处理和相机连接。",
-        "language2": "1. Optimize control processing and camera connection."
+        "language1": "增加对 M11 相机的支持。",
+        "language2": "Added support for the M11 camera."
       },
       "update_contents_url": "X3L Firmware Instructions.pdf",
-      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3L_V1.09_APP.zip",
-      "version": "V1.09"
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3L_V1.12_app.zip",
+      "version": "V1.12"
     },
     {
       "archive": "X3N/archives/X3N_V1.22_APP.zip",
@@ -904,6 +1125,91 @@
       "update_contents_url": "X3S Firmware Instructions.pdf",
       "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3S_V1.22_APP.zip",
       "version": "V1.22"
+    },
+    {
+      "archive": "X3ProC/archives/X3pro_C_v1.22_app.zip",
+      "device_id": "X3ProC",
+      "doc": "X3ProC/docs/X3pro-C 固件说明 X3pro-C Firmware Instructions20260813.pdf",
+      "doc_sha256": "bf786d654a7d447b636df8a5c5df574e475a38b87e30de1214502e4d97bac0aa",
+      "firmware_url": "X3pro_C_v1.22_app.zip",
+      "release_date": "2026/08/13",
+      "sha256": "c31ee5928c0db59db45d46db5252d640b512bbd26ba38641957a8d9821c85b3c",
+      "size": 689123,
+      "update_contents": {
+        "language1": "1.UI更新;\n2.增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-C 固件说明 X3pro-C Firmware Instructions20260813.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3pro_C_v1.22_app.zip",
+      "version": "V1.22"
+    },
+    {
+      "archive": "X3ProF/archives/X3pro_F_v1.08_app.zip",
+      "device_id": "X3ProF",
+      "doc": "X3ProF/docs/X3pro-F 固件说明 X3pro-F Firmware Instructions20260813.pdf",
+      "doc_sha256": "6a6b934046df7728f9451d671c62e14b02b30e32468b88bcc2c982b11cee0520",
+      "firmware_url": "X3pro_F_v1.08_app.zip",
+      "release_date": "2026/08/13",
+      "sha256": "43d75f98bfbad0edc9b575dc5cba82be2bc28784ec33af4702b7f3e369d20c74",
+      "size": 679415,
+      "update_contents": {
+        "language1": "1.UI更新;\n2.增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-F 固件说明 X3pro-F Firmware Instructions20260813.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3pro_F_v1.08_app.zip",
+      "version": "V1.08"
+    },
+    {
+      "archive": "X3ProN/archives/X3pro_N_v1.14_app.zip",
+      "device_id": "X3ProN",
+      "doc": "X3ProN/docs/X3pro-N 固件说明 X3pro-N Firmware Instructions20260813.pdf",
+      "doc_sha256": "ddede435f1fa052d869554fd0c7e89ff6a0f4acba86d5d2418997fde35c4d3a1",
+      "firmware_url": "X3pro_N_v1.14_app.zip",
+      "release_date": "2026/08/13",
+      "sha256": "acb5e6884273c50479d3d78e3e0a17b2368022417b4e3bd0545383b584647d1f",
+      "size": 685770,
+      "update_contents": {
+        "language1": "1. UI 更新;\n2. 增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-N 固件说明 X3pro-N Firmware Instructions20260813.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3pro_N_v1.14_app.zip",
+      "version": "V1.14"
+    },
+    {
+      "archive": "X3ProO/archives/X3pro_O_v1.08_app.zip",
+      "device_id": "X3ProO",
+      "doc": "X3ProO/docs/X3pro-O 固件说明 X3pro-O Firmware Instructions20260813.pdf",
+      "doc_sha256": "47ee7240c5408cfc45ddd39201f10b460e2ba025bb1b8b2ed67f2846d025f239",
+      "firmware_url": "X3pro_O_v1.08_app.zip",
+      "release_date": "2026/08/13",
+      "sha256": "83ad4ca689dd1230cc0086b2284d4d0a81b9a6a51ddadb42505866fbb1d4f806",
+      "size": 676131,
+      "update_contents": {
+        "language1": "1. UI 更新;\n2. 增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-O 固件说明 X3pro-O Firmware Instructions20260813.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3pro_O_v1.08_app.zip",
+      "version": "V1.08"
+    },
+    {
+      "archive": "X3ProS/archives/X3pro_S_v1.11_app.zip",
+      "device_id": "X3ProS",
+      "doc": "X3ProS/docs/X3pro-S 固件说明 X3pro-S Firmware Instructions20260813.pdf",
+      "doc_sha256": "c743d86e208aa399b4384d7d54e43f5e575e0755b556ac7c095464da58e8ba32",
+      "firmware_url": "X3pro_S_v1.11_app.zip",
+      "release_date": "2026/08/13",
+      "sha256": "c394adfb9e868e129fd77c2f003f041868c116f4a86df20ef30fde3326e10914",
+      "size": 676517,
+      "update_contents": {
+        "language1": "1. UI 更新;\n2. 增加 LED 闪光灯控制",
+        "language2": "1. UI Update\n2. Added Support for LED Flash Control"
+      },
+      "update_contents_url": "X3pro-S 固件说明 X3pro-S Firmware Instructions20260813.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/X3pro_S_v1.11_app.zip",
+      "version": "V1.11"
     },
     {
       "archive": "XProIIC/archives/XProIIC_V1.40.zip",
@@ -1159,6 +1465,23 @@
       "update_contents_url": "iT30ProS Firmware Instructions.pdf",
       "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT30ProS_V1.07.zip",
       "version": "V1.07"
+    },
+    {
+      "archive": "iT32R/archives/iT32R_V1.02.zip",
+      "device_id": "iT32R",
+      "doc": "iT32R/docs/iT32R Firmware Instructions.pdf",
+      "doc_sha256": "d2348610447e1e7cf55bb63c4e3c7a506517a28858492c299cf304b487bf539c",
+      "firmware_url": "iT32R_V1.02.zip",
+      "release_date": "2026/12/17",
+      "sha256": "ab7f2bca53b232617d5954cbc5aa017f9b2bbb8c69fbb355f4a5533f2bf606ef",
+      "size": 445549,
+      "update_contents": {
+        "language1": "优化造型灯在1档亮度时会闪烁的问题。",
+        "language2": "Optimize the issue that the modeling light flickers at brightness level 1."
+      },
+      "update_contents_url": "iT32R Firmware Instructions.pdf",
+      "url": "https://www.godox.com/Downloads/G3_V2.0_bins/iT32R_V1.02.zip",
+      "version": "V1.02"
     },
     {
       "archive": "iT32/archives/iT32_V1.18.zip",
